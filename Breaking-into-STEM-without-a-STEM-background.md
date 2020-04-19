@@ -16,18 +16,18 @@ Khan Academy
 Cisco Networking Academy
 Hackr.io
 Stack Overflow
-Blogs or news sites to check out:
+**Blogs or news sites:**
 
-Betakit
-Techcrunch
-Techrepublic
-IT World Canada
-Conferences & Events to check out:
+*[Betakit](https://betakit.com/)
+* [Techcrunch](https://techcrunch.com/)
+* [Techrepublic](https://www.techrepublic.com/)
+* [IT World Canada](https://www.itworldcanada.com/)
+**Conferences & Events to check out:**
 
-Major Hacking League (MHL)
-Collision
-Elevate Tech Fest
-Tech Toronto
+* [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
+* [ Collision - one of North America's largest tech conferences!](https://collisionconf.com/)
+* Elevate Tech Fest
+* Tech Toronto
 Podcasts:
 
 TechStuff
