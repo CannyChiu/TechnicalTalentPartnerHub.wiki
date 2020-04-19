@@ -8,7 +8,6 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 **E-Learning Sites:**
 
 * [LinkedIn Learning](https://www.linkedin.com/learning/me) - be sure to check out your local library or school to see if the costs are covered!
-
 * [Grow With Google - Digital Garage](https://learndigital.withgoogle.com/digitalgarage) - Great for building your digital marketing toolkit!
 * [Code Academy](https://www.codecademy.com/learn) - great for hands-on application of development knowledge, you will work on a number of guided coding exercises to achieve badges along your designated learning path!
 * [Udemy](https://www.udemy.com/)
