@@ -2,13 +2,12 @@
 
 So how does one learn about technology without a STEM degree? Similar to alot of folks in this industry, most of my learning comes from non-traditional mediums: hackathons & conferences, online courses, and open source projects.
 
-I wanted to share some of the resources that I use on a daily basis to learn about technology! Most of the resources are FREE, however, there are a couple that may be low cost.
+_I wanted to share some of the resources that I use on a daily basis to learn about technology! Most of the resources are FREE, however, there are a couple that may be low cost._
 
 
-E-Learning Sites:
+**E-Learning Sites:**
 
-Lynda.com (LinkedIn Learning) - be sure to check out your local library or school to see if the costs are covered!
-PluralSight
+ - be sure to check out your local library or school to see if the costs are covered!
 Grow With Google
 Code Academy
 Udemy
