@@ -34,15 +34,13 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 
 **Podcasts:**
 
-* TechStuff
-* TEDTalks Technology
-* The Future of Everything
-* Anatomy of Next
-* Future Tense
-* HBR IdeaCast
-* Startup Canada Podcast
-* All Hands on Tech
-* The Stack Overflow Podcast
+* [TechStuff](https://www.stitcher.com/podcast/how-stuff-works/techstuff-19977)
+* [TedTalks Technology](https://podcasts.apple.com/us/podcast/ted-talks-technology/id470624027)
+* [The Future of Everything](https://www.wsj.com/podcasts/wsj-the-future-of-everything)
+* [HBR IdeaCast](https://hbr.org/2018/01/podcast-ideacast)
+* [Startup Canada Podcast](https://www.startupcan.ca/podcasts/)
+* [All Hands on Tech](https://open.spotify.com/show/3V2FLPRrjd3hJc26CwbXUW?si=wOyBhd7_TUaHsyszHF3BZA)
+* [The Stack Overflow Podcast](https://stackoverflow.blog/podcast/)
 
 I will be continuing to update this wiki as I uncover other great resources. If I am missing anything or if you enjoyed looking through some of these resources - connect with me on LinkedIn! I would love to continue to update this blog and share resources with other people!
 
