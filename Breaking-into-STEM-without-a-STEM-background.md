@@ -8,7 +8,7 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 **E-Learning Sites:**
 
  - be sure to check out your local library or school to see if the costs are covered!
-Grow With Google
+[Grow With Google - Digital Garage](https://learndigital.withgoogle.com/digitalgarage)
 Code Academy
 Udemy
 Khan Academy
