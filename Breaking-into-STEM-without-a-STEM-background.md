@@ -41,6 +41,10 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 * [All Hands on Tech](https://open.spotify.com/show/3V2FLPRrjd3hJc26CwbXUW?si=wOyBhd7_TUaHsyszHF3BZA)
 * [The Stack Overflow Podcast](https://stackoverflow.blog/podcast/)
 
+Community Groups - Slack, Reddit
+* [1000 Slack Communities in Tech!](https://standuply.com/The_List_of_1000_Slack_Communities_by_Standuply.pdf)
+* [CS Career Questions](https://www.reddit.com/r/cscareerquestions/)
+
 I will be continuing to update this wiki as I uncover other great resources. If I am missing anything or if you enjoyed looking through some of these resources - connect with me on LinkedIn! I would love to continue to update this blog and share resources with other people!
 
 #elearning #techforall #personalgrowth
