@@ -15,7 +15,7 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 * [Khan Academy](https://www.khanacademy.org/)
 * [Cisco Networking Academy](https://www.netacad.com/courses/all-courses) - great website for free courses on Networking and Information Security!
 * [Hackr.io](https://hackr.io/) - Breaks down technology concepts and questions down into Q/A type lists!
-[Stack Overflow Talent](https://stackoverflow.com/talent/en/resources) - Provides insight on the different opportunities available in Development and insights from a Developer perspective.
+* [Stack Overflow Talent](https://stackoverflow.com/talent/en/resources) - Provides insight on the different opportunities available in Development and insights from a Developer perspective.
 
 **Blogs or news sites:**
 
@@ -28,9 +28,9 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 
 * [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
 * [ Collision - one of North America's largest tech conferences!](https://collisionconf.com/)
-* Elevate Tech Fest
-* Tech Toronto
-* Meetup.com 
+* [Elevate Tech Fest](https://elevate.ca/) - awesome tech conference hosted in Toronto!
+* [Tech Toronto](https://www.techtoronto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
+* [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
 
 **Podcasts:**
 
@@ -41,6 +41,8 @@ _I wanted to share some of the resources that I use on a daily basis to learn ab
 * Future Tense
 * HBR IdeaCast
 * Startup Canada Podcast
+* All Hands on Tech
+* The Stack Overflow Podcast
 
 I will be continuing to update this wiki as I uncover other great resources. If I am missing anything or if you enjoyed looking through some of these resources - connect with me on LinkedIn! I would love to continue to update this blog and share resources with other people!
 
