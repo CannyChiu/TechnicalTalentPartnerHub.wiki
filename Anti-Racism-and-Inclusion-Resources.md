@@ -18,6 +18,7 @@ Ways to be an ally:
 
 Articles highlighting the business advantages of diversity and inclusion:
 
+Employee Resource Groups: 
 
 "Priviledge is about whether cultural, legal and insitutional systems are experienced equally by everyone"
 - Invite people to your network 
