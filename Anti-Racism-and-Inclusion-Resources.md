@@ -12,3 +12,9 @@ https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next
 
 "Dolly Chugh's book -> "Our identities do not necessarily protect us from the smog"
 Some diversity and inclusion organizations to be involved with:
+
+Ways to be an ally:
+- recommend others for job opportunities
+- Invite people to your network 
+- Take the IAT - understand your own implicit biases
+- Share diversity & inclusion content - aim to educate others
