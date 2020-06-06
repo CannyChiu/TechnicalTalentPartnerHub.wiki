@@ -1,7 +1,7 @@
 D&I LinkedIn Learning Path:
 
 IAT scores: 
-My favourite books:
+My favourite books: "Why are all the black kids sitting together in the Cafeteria"
 
 My Favourite Podcasts:
 
