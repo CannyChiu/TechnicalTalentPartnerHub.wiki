@@ -15,6 +15,11 @@ Some diversity and inclusion organizations to be involved with:
 
 Ways to be an ally:
 - recommend others for job opportunities
+
+Articles highlighting the business advantages of diversity and inclusion:
+
+
+"Priviledge is about whether cultural, legal and insitutional systems are experienced equally by everyone"
 - Invite people to your network 
 - Take the IAT - understand your own implicit biases
 - Share diversity & inclusion content - aim to educate others
