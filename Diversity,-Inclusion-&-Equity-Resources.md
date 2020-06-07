@@ -8,7 +8,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
-**Books: **
+****Books: ****
 * Why are all the black kids sitting together in the Cafeteria by Beverly Tatum
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
@@ -18,13 +18,13 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Operation Code
 
 **Articles:**
-* **On what privilege can look like in day-to-day actions: **"Unpacking the knapsack" - Peggy McIntosh
+* ****On what privilege can look like in day-to-day actions:** https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
 * **On the impact of mispronouncing names:** https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 * **On what our white allies can do to support us:** https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
 * **On Equality vs. Equity:** https://publichealthonline.gwu.edu/blog/equity-vs-equality/
 * **On Concrete examples of micro-aggressions in everyday life:** https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 * **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
-* **On Inclusion in the workplace: **https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
+* **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!**
