@@ -16,7 +16,8 @@ My favourite Articles:
 * https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 * 75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
 * https://publichealthonline.gwu.edu/blog/equity-vs-equality/
-
+https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
+https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 
 Some diversity and inclusion organizations to be involved with:
 
