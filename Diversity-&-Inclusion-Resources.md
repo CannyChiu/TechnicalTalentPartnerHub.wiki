@@ -19,6 +19,7 @@ Operation Code
 * https://publichealthonline.gwu.edu/blog/equity-vs-equality/
 https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
+https://www.vox.com/the-highlight/2019/5/20/18542843/intersectionality-conservatism-law-race-gender-discrimination
 
 **Some diversity and inclusion organizations to be involved with:**
 * Black Professionals in Tech
