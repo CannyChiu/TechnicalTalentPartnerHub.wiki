@@ -1,3 +1,7 @@
+With June being both PRIDE & Indigenous History Month in Canada, on top of the main stream dialogue on the challenges that our black communities are facing, I have been trying my best to educate myself on being a better ally and a builder of communities. In my self-education, I've been using a number of different mediums to learn about diversity & inclusion and I wanted to share these with my network.
+
+Please note: this is just my personal list, there are many incredible resources available online as well as DEI Consultants that can guide your organization through Systemic Change.
+
 **D&I LinkedIn Learning Path:**
 https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
 
