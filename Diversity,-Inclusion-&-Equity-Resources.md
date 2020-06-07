@@ -3,26 +3,29 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
 **D&I LinkedIn Learning Path:**
-https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
+LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging for All" - great 5 hour learning path that digs into unconscious bias, creating inclusive conversations, communicating across different cultures and more.
+**Link:** https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
 
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
-**My favourite books: **
+**Books: **
 * "Why are all the black kids sitting together in the Cafeteria"
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
 
-**My Favourite Podcasts:**
-Crescendo D&I
-Operation Code
+**Podcasts:**
+* Crescendo D&I
+* Operation Code
 
-**My favourite Articles:**
-* On what priviledge can look like in day-to-day actions: "Unpacking the knapsack" - Peggy McIntosh
-* On the impact of mispronouncing names: https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
-* On what our white allies can do to support us: 75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
-* On Equality vs. Equity: https://publichealthonline.gwu.edu/blog/equity-vs-equality/
-* On Concrete examples of micro-aggresions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
-* On Intersectionality: https://time.com/5560575/intersectionality-theory/
+**Articles:**
+* **On what privilege can look like in day-to-day actions: **"Unpacking the knapsack" - Peggy McIntosh
+* **On the impact of mispronouncing names:** https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
+* **On what our white allies can do to support us:** https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
+* **On Equality vs. Equity:** https://publichealthonline.gwu.edu/blog/equity-vs-equality/
+* **On Concrete examples of micro-aggressions in everyday life:** https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
+* **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
+* **On Inclusion in the workplace: **https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
+
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!**
 * Black Professionals in Tech (Black Professionals in Tech - CAN/US)
@@ -43,6 +46,3 @@ Operation Code
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
-
-**Articles highlighting the business advantages of diversity and inclusion:**
-* Deloitte: https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
