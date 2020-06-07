@@ -26,26 +26,23 @@ Operation Code
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!**
 * Black Professionals in Tech (Black Professionals in Tech - CAN/US)
-* ACCES Employment (Newcomers in Tech - CAN)
-* Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
-* Lesbians in Tech (LGBTQ2A+ in Tech - US)
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
-* American Indian Science and Engeering
 * Move The Dial (Women in Tech - CAN/US)
 * Tech Teahouse (Women in Tech - CAN)
 * Women in Communications and Technology (Women in Tech - CAN)
-* StartProud (LGBTQ2A+ in Tech - CAN)
+* VentureOut (LGBTQ2A+ in Tech - CAN)
+* Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
+* Lesbians in Tech (LGBTQ2A+ in Tech - US)
 * LimeConnect (Students with different abilities - CAN/US)
 * NPower (Underrepresented communities in Tech - CAN/US)
+* ACCES Employment (Newcomers in Tech - CAN)
 * Technology Council (Indigenous communities in Tech - CAN)
+* American Indian Science and Engineering Society (Indigenous communities in Tech - US)
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
 
 **Articles highlighting the business advantages of diversity and inclusion:**
-* https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
-
-
-Employee Resource Groups: 
+* Deloitte: https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
