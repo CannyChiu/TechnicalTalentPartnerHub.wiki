@@ -12,20 +12,20 @@ My Favourite Podcasts:
 Crescendo D&I
 
 My favourite Articles:
-"Unpacking the knapsack" - Peggy McIntosh
-https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
-75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
+* "Unpacking the knapsack" - Peggy McIntosh
+* https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
+* 75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
+* https://publichealthonline.gwu.edu/blog/equity-vs-equality/
+
 
 Some diversity and inclusion organizations to be involved with:
+
 
 Ways to be an ally:
 - recommend others for job opportunities
 
 Articles highlighting the business advantages of diversity and inclusion:
+* https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
+
 
 Employee Resource Groups: 
-
-"Priviledge is about whether cultural, legal and insitutional systems are experienced equally by everyone"
-- Invite people to your network 
-- Take the IAT - understand your own implicit biases
-- Share diversity & inclusion content - aim to educate others
