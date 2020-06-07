@@ -22,21 +22,22 @@ Operation Code
 * On what our white allies can do to support us: 75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
 * On Equality vs. Equity: https://publichealthonline.gwu.edu/blog/equity-vs-equality/
 * On Concrete examples of micro-aggresions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
-* https://www.vox.com/the-highlight/2019/5/20/18542843/intersectionality-conservatism-law-race-gender-discrimination
+* On Intersectionality: https://time.com/5560575/intersectionality-theory/
 
 **Some diversity and inclusion organizations to be involved with:**
-* Black Professionals in Tech
-* ACCES Employment
-* Bridge School
-* Lesbians in Tech
-* National Society of Black Engineers
-* Ascend Canada
+* Black Professionals in Tech (Black Professionals in Tech - CAN/US)
+* ACCES Employment (Newcomers in Tech - CAN)
+* Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
+* Lesbians in Tech (LGBTQ2A+ in Tech - US)
+* National Society of Black Engineers (Black Professionals in Tech - CAN/US)
+* Ascend Canada (Asian Professionals - CAN/US)
+* North American Association of Asian Professionals (Asian Professionals - CAN/US)
 * American Indian Science and Engeering
-* Move The Dial
-* StartProud
-* LimeConnect
-* NPower
-* Technology Council (Indigenous)
+* Move The Dial (Women in Tech - CAN/US)
+* StartProud (LGBTQ2A+ in Tech - CAN)
+* LimeConnect (Students with different abilities - CAN/US)
+* NPower (Underrepresented communities in Tech - CAN/US)
+* Technology Council (Indigenous communities in Tech - CAN)
 * Operation Code (US Tech)
 * Veterans Who Code (Canadian Military in Tech)
 
