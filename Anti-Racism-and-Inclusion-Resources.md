@@ -33,6 +33,8 @@ https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses
 * LimeConnect
 * NPower
 * Technology Council (Indigenous)
+* Operation Code (US Tech)
+* Veterans Who Code (Canadian Military in Tech)
 
 **Articles highlighting the business advantages of diversity and inclusion:**
 * https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
