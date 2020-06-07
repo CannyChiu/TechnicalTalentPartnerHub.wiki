@@ -24,7 +24,7 @@ Operation Code
 * On Concrete examples of micro-aggresions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 * On Intersectionality: https://time.com/5560575/intersectionality-theory/
 
-**Some diversity and inclusion organizations to be involved with:**
+**Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!**
 * Black Professionals in Tech (Black Professionals in Tech - CAN/US)
 * ACCES Employment (Newcomers in Tech - CAN)
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
@@ -34,12 +34,15 @@ Operation Code
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
 * American Indian Science and Engeering
 * Move The Dial (Women in Tech - CAN/US)
+* Tech Teahouse (Women in Tech - CAN)
+* Women in Communications and Technology (Women in Tech - CAN)
 * StartProud (LGBTQ2A+ in Tech - CAN)
 * LimeConnect (Students with different abilities - CAN/US)
 * NPower (Underrepresented communities in Tech - CAN/US)
 * Technology Council (Indigenous communities in Tech - CAN)
-* Operation Code (US Tech)
-* Veterans Who Code (Canadian Military in Tech)
+* Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
+* Operation Code (Military Veterans in Tech - US)
+* Veterans Who Code (Military Veterans in Tech - CAN)
 
 **Articles highlighting the business advantages of diversity and inclusion:**
 * https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
