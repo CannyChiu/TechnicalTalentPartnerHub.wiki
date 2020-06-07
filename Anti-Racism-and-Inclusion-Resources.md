@@ -1,17 +1,18 @@
-D&I LinkedIn Learning Path:
+**D&I LinkedIn Learning Path:**
 https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
 
-Implicit Association Test - Harvard: https://implicit.harvard.edu/implicit/
+**Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
-My favourite books: 
+**My favourite books: **
 * "Why are all the black kids sitting together in the Cafeteria"
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
 
-My Favourite Podcasts:
+**My Favourite Podcasts:**
 Crescendo D&I
+Operation Code
 
-My favourite Articles:
+**My favourite Articles:**
 * "Unpacking the knapsack" - Peggy McIntosh
 * https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 * 75 Things Wwhite People Can Do For Racial Justice: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
@@ -19,13 +20,21 @@ My favourite Articles:
 https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 
-Some diversity and inclusion organizations to be involved with:
+**Some diversity and inclusion organizations to be involved with:**
+* Black Professionals in Tech
+* ACCES Employment
+* Bridge School
+* Lesbians in Tech
+* National Society of Black Engineers
+* Ascend Canada
+* American Indian Science and Engeering
+* Move The Dial
+* StartProud
+* LimeConnect
+* NPower
+* Technology Council (Indigenous)
 
-
-Ways to be an ally:
-- recommend others for job opportunities
-
-Articles highlighting the business advantages of diversity and inclusion:
+**Articles highlighting the business advantages of diversity and inclusion:**
 * https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 
 
