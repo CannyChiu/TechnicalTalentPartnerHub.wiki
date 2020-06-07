@@ -8,7 +8,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
-****Books: ****
+**Books:**
 * Why are all the black kids sitting together in the Cafeteria by Beverly Tatum
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
