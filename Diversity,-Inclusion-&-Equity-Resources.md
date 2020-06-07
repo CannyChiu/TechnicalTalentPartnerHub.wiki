@@ -22,13 +22,13 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * **On the impact of mispronouncing names:** https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 * **On what our white allies can do to support us:** https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
 * **On Equality vs. Equity:** https://publichealthonline.gwu.edu/blog/equity-vs-equality/
-* **On Concrete examples of micro-aggressions in everyday life:** https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
+* **On concrete examples of micro-aggressions in everyday life:** https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 * **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
 * **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 
 
-**Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!**
-* Black Professionals in Tech (Black Professionals in Tech - CAN/US)
+**Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
+* BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US)
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
