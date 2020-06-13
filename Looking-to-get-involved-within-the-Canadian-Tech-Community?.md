@@ -48,7 +48,13 @@ Slack Groups!
 * Microsoft Developers Chat
 * MindtheProduct
 * Ministry of Testing
-* 
+* React Native Creative
+* TechTO Insiders
+* TorontoJS
+* Umbraco
+* UX Mastery
+* Vancouver Developers
+* Write the Docs
 
 
 
