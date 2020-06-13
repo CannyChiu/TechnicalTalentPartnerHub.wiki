@@ -1,3 +1,4 @@
+**Meet-ups!**
 * C# Corner Toronto Chapter Meetup: https://www.meetup.com/C-Corner-Toronto-Chapter-Meetup/
 * Microsoft Reactor Toronto: https://www.meetup.com/Microsoft-Reactor-Toronto/
 * Women Who Code Toronto: https://www.meetup.com/Women-Who-Code-Toronto/
@@ -36,6 +37,18 @@
 * iOSKW: https://www.meetup.com/iOSKitchenerWaterloo/
 * Toronto Cloud Native Development Meetup: https://www.meetup.com/Toronto-Cloud-Native-Development-Meetup/
 * Mississauga Software Developer: https://www.meetup.com/Mississauga-Software-Devs/
+
+Slack Groups!
+* Women in Data Engineering - AISC
+* CodePenOttawa
+* DevChat 
+* Drupal 
+* GDG Toronto Android
+* iOS Developers
+* Microsoft Developers Chat
+* MindtheProduct
+* Ministry of Testing
+* 
 
 
 
