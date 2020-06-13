@@ -15,14 +15,29 @@
 * Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
 * North Toronto Cloud & DevOps User Group: https://www.meetup.com/NorthTorontoUG/
 * HackerNest Toronto Tech Socials: https://www.meetup.com/HackerNest/
-Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
-NSCoder Toronto - MacOS and iOS Developer: https://www.meetup.com/NSCoderTO/
-Toronto .NET Meetup: https://www.meetup.com/Toronto-NET-Meetup/
-Toronto Enterprise DevOps User Group: https://www.meetup.com/Toronto-Enterprise-DevOps-User-Group/
-Devhub Toronto: https://www.meetup.com/Devhub/
-Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
-ProductTank Toronto: https://www.meetup.com/ProductTank_Toronto/
-React Native Creative - Toronto: https://www.meetup.com/React-Native-Creative-Active/
-DevTO: https://www.meetup.com/DevTOEvents/
+* Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
+* NSCoder Toronto - MacOS and iOS Developer: https://www.meetup.com/NSCoderTO/
+* Toronto .NET Meetup: https://www.meetup.com/Toronto-NET-Meetup/
+* Toronto Enterprise DevOps User Group: https://www.meetup.com/Toronto-Enterprise-DevOps-User-Group/
+* Devhub Toronto: https://www.meetup.com/Devhub/
+* Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
+* ProductTank Toronto: https://www.meetup.com/ProductTank_Toronto/
+* React Native Creative - Toronto: https://www.meetup.com/React-Native-Creative-Active/
+* DevTO: https://www.meetup.com/DevTOEvents/
+* Toronto Hack & Tell: https://www.meetup.com/Toronto-Hack-and-Tell/
+* Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
+* ReactTO: https://www.meetup.com/ReactTO/
+* React + Native Toronto: https://www.meetup.com/Toronto-React-Native/
+* Kotlin Toronto: https://www.meetup.com/Kotlin-Toronto/
+* Toronto .NET Developer Meetup: https://www.meetup.com/Toronto-NET-Developer-Meetup/
+* Angular Toronto Meet up: https://www.meetup.com/AngularToronto/
+* Swift Hack Night: https://www.meetup.com/Swift-Hack-Night/
+* #DevTO: https://www.meetup.com/DevTOEvents/
+* iOSKW: https://www.meetup.com/iOSKitchenerWaterloo/
+* Toronto Cloud Native Development Meetup: https://www.meetup.com/Toronto-Cloud-Native-Development-Meetup/
+* Mississauga Software Developer: https://www.meetup.com/Mississauga-Software-Devs/
+
+
+
 
 
