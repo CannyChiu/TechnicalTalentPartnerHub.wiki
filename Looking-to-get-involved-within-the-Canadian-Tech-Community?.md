@@ -13,3 +13,16 @@
 * Metro Toronto .NET User Group: https://www.meetup.com/metrotorontoug/
 * DevOpsTO: https://www.meetup.com/DevOpsTO/
 * Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
+* North Toronto Cloud & DevOps User Group: https://www.meetup.com/NorthTorontoUG/
+* HackerNest Toronto Tech Socials: https://www.meetup.com/HackerNest/
+Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
+NSCoder Toronto - MacOS and iOS Developer: https://www.meetup.com/NSCoderTO/
+Toronto .NET Meetup: https://www.meetup.com/Toronto-NET-Meetup/
+Toronto Enterprise DevOps User Group: https://www.meetup.com/Toronto-Enterprise-DevOps-User-Group/
+Devhub Toronto: https://www.meetup.com/Devhub/
+Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
+ProductTank Toronto: https://www.meetup.com/ProductTank_Toronto/
+React Native Creative - Toronto: https://www.meetup.com/React-Native-Creative-Active/
+DevTO: https://www.meetup.com/DevTOEvents/
+
+
