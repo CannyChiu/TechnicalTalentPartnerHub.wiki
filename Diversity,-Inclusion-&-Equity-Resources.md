@@ -29,6 +29,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
+* DevColor (Black Professionals in Tech - US)
 * BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US)
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
