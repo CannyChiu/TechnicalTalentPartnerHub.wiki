@@ -35,6 +35,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
 * Move The Dial (Women in Tech - CAN/US)
 * Tech Teahouse (Women in Tech - CAN)
+* Latinas in Computing (Women in Tech - US)
 * Women in Communications and Technology (Women in Tech - CAN)
 * VentureOut (LGBTQ2A+ in Tech - CAN)
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
