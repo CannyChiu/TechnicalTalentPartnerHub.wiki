@@ -38,6 +38,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Tech Teahouse (Women in Tech - CAN)
 * Latinas in Computing (Women in Tech - US)
 * Women in Communications and Technology (Women in Tech - CAN)
+* Women in Tech Scotland (Women in Tech - UK)
 * VentureOut (LGBTQ2A+ in Tech - CAN)
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
 * Lesbians in Tech (LGBTQ2A+ in Tech - US)
