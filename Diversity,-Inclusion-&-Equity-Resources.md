@@ -12,6 +12,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Why are all the black kids sitting together in the Cafeteria by Beverly Tatum
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
+* Inclusion Dividend: Why Investing in Diversity & Inclusion Pays off by Mark Kaplan
 
 **Podcasts:**
 * Crescendo D&I
@@ -30,6 +31,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 * DevColor (Black Professionals in Tech - US)
+* Technologists of Color (Black Professionals in Tech - US)
 * BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US)
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
