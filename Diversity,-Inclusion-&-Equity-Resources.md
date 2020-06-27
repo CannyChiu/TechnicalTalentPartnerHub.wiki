@@ -25,7 +25,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * **On concrete examples of micro-aggressions in everyday life:** https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
 * **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
 * **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
-*****On the challenges of women in technology****: https://www.hiremorewomenintech.com/
+* *****On the challenges of women in technology****: https://www.hiremorewomenintech.com/
 
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
