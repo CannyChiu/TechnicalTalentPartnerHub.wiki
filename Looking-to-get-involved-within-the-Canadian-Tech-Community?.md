@@ -2,6 +2,7 @@
 * C# Corner Toronto Chapter Meetup: https://www.meetup.com/C-Corner-Toronto-Chapter-Meetup/
 * Microsoft Reactor Toronto: https://www.meetup.com/Microsoft-Reactor-Toronto/
 * Women Who Code Toronto: https://www.meetup.com/Women-Who-Code-Toronto/
+* Chicago Women Developers: https://www.meetup.com/WomanDevelopers/
 * Toronto Mobile .NET Development: https://www.meetup.com/TorontoMobileDevelopers/
 * GDG Toronto Android: https://www.meetup.com/ToAndroidDev/
 * Cyber Tech & Risk: https://www.meetup.com/Cyber-Tech-Risk/
