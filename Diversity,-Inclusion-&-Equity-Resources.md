@@ -46,6 +46,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * VentureOut (LGBTQ2A+ in Tech - CAN)
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
 * Lesbians in Tech (LGBTQ2A+ in Tech - US)
+* Out in Tech (LGBTQ2A+ in Tech - US)
 * LimeConnect (Students with different abilities - CAN/US)
 * NPower (Underrepresented communities in Tech - CAN/US)
 * ACCES Employment (Newcomers in Tech - CAN)
