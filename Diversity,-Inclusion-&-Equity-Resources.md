@@ -33,6 +33,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Diversify Tech -Crowd sourced community site (All groups within tech)
 * DevColor (Black Professionals in Tech - US)
 * Technologists of Color (Black Professionals in Tech - US)
+* BIT - Blacks in Technology (Black Professionals in Tech - US)
 * BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US)
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
