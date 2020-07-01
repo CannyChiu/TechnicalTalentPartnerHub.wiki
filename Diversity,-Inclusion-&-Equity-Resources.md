@@ -49,6 +49,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Out in Tech (LGBTQ2A+ in Tech - US)
 * LimeConnect (Students with different abilities - CAN/US)
 * NPower (Underrepresented communities in Tech - CAN/US)
+* Techqueria | Latinx in Tech (Underrepresented communities in Tech - US)
 * ACCES Employment (Newcomers in Tech - CAN)
 * Technology Council (Indigenous communities in Tech - CAN)
 * American Indian Science and Engineering Society (Indigenous communities in Tech - US)
