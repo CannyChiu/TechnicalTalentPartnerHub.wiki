@@ -1,12 +1,12 @@
 **Meet-ups!**
+
+**Toronto-KW Corridor**
 * C# Corner Toronto Chapter Meetup: https://www.meetup.com/C-Corner-Toronto-Chapter-Meetup/
 * Microsoft Reactor Toronto: https://www.meetup.com/Microsoft-Reactor-Toronto/
 * Women Who Code Toronto: https://www.meetup.com/Women-Who-Code-Toronto/
-* Chicago Women Developers: https://www.meetup.com/WomanDevelopers/
 * Toronto Mobile .NET Development: https://www.meetup.com/TorontoMobileDevelopers/
 * GDG Toronto Android: https://www.meetup.com/ToAndroidDev/
 * Cyber Tech & Risk: https://www.meetup.com/Cyber-Tech-Risk/
-* Voice Tech Global: https://www.meetup.com/voice-tech-global/
 * Toronto Code Mentoring: https://www.meetup.com/Toronto-Code-Mentoring/
 * Toronto Women In Product Management: https://www.meetup.com/Toronto-Women-in-Product-Management/
 * Toronto JavaScript: https://www.meetup.com/torontojs/
@@ -14,7 +14,6 @@
 * Toronto Java Users Group: https://www.meetup.com/Toronto-Java-Users-Group/
 * Metro Toronto .NET User Group: https://www.meetup.com/metrotorontoug/
 * DevOpsTO: https://www.meetup.com/DevOpsTO/
-* Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
 * North Toronto Cloud & DevOps User Group: https://www.meetup.com/NorthTorontoUG/
 * HackerNest Toronto Tech Socials: https://www.meetup.com/HackerNest/
 * Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
@@ -39,14 +38,15 @@
 * Toronto Cloud Native Development Meetup: https://www.meetup.com/Toronto-Cloud-Native-Development-Meetup/
 * Mississauga Software Developer: https://www.meetup.com/Mississauga-Software-Devs/
 
-Ottawa
+**Ottawa**
 * Ottawa DevOps Group: https://www.meetup.com/DevOps-Ottawa/
 * ProductTank Ottawa: https://www.meetup.com/ProductTank-Ottawa/
 * Ottawa ReactJS: https://www.meetup.com/Ottawa-ReactJS-Meetup/
 * DrupalYOW: https://www.meetup.com/DrupalYOW/
 * SaaS Ottawa: https://www.meetup.com/SaaSOtt/
+* Ottawa-Gatineau CocoaHeads: https://www.meetup.com/Ottawa-Gatineau-CocoaHeads/
 
-Montreal
+**Montreal**
 * Montreal CTO and Lead Developer: https://www.meetup.com/Montreal-CTO-Meetup/
 * Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
 * Software Test Automation: https://www.meetup.com/Software-Test-Automation/
@@ -60,8 +60,18 @@ Montreal
 * Angular Montreal: https://www.meetup.com/Angular-Montreal/
 * SiteCore User Group Montreal: https://www.meetup.com/Montreal-Sitecore-User-Group/
 
-Halifax
+**Halifax**
 * Halifax Angular: https://www.meetup.com/Halifax-Angular-Meetup/
 * Halifax ReactJS: https://www.meetup.com/Halifax-ReactJS-Meetup/
 * Halifax Product Management: https://www.meetup.com/Halifax-Product-Management-Meetup-Group/
 * DevOps Halifax: https://www.meetup.com/DevOps-Halifax/
+
+**Calgary**
+* Software Developers of Calgary: https://www.meetup.com/Software-Developers-Learning-Together/
+* Calgary UX: https://www.meetup.com/CalgaryUX/
+* Calgary JavaScript: https://www.meetup.com/calgaryjs/
+* Calgary IOS Developers: https://www.meetup.com/Calgary-iOS-Developers/
+* Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
+* Product Calgary: https://www.meetup.com/ProductCalgary/
+* Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
+* Calgary .NET Group: https://www.meetup.com/Calgary-net-User-Group/
