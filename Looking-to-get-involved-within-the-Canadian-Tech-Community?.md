@@ -46,6 +46,18 @@ Ottawa
 * DrupalYOW: https://www.meetup.com/DrupalYOW/
 * SaaS Ottawa: https://www.meetup.com/SaaSOtt/
 
+Montreal
+* Montreal CTO and Lead Developer: https://www.meetup.com/Montreal-CTO-Meetup/
+* Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
+* Software Test Automation: https://www.meetup.com/Software-Test-Automation/
+* GraphQL Meet-up: https://www.meetup.com/GraphQL-Montreal/
+* Women of Product: https://www.meetup.com/WomenOfProductMTL/
+* Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
+* Drupal Montreal: https://www.meetup.com/Drupal-Montreal/
+* MSDevMontreal: https://www.meetup.com/msdevmtl/
+* React Native: https://www.meetup.com/React-MTL/
+* Docker Montreal: https://www.meetup.com/Docker-Montreal/
+* Angular Montreal: https://www.meetup.com/Angular-Montreal/
 
 Slack Groups!
 * Women in Data Engineering - AISC
