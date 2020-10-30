@@ -82,4 +82,6 @@
 * Vancouver Android Developers: https://www.meetup.com/van-android-developers/
 * TechTalent BC: https://www.meetup.com/Tech-talent-meetup/
 * .NET Users of BC: https://www.meetup.com/NET-User-Group-of-BC/
-* Woman who code Vancouver: https://www.meetup.com/Women-Who-Code-Vancouver/
+* Women who code Vancouver: https://www.meetup.com/Women-Who-Code-Vancouver/
+* React Vancouver Meetup: https://www.meetup.com/ReactJS-Vancouver-Meetup/
+* Women Can Tech: https://www.meetup.com/Women-Can-Tech-YVR/
