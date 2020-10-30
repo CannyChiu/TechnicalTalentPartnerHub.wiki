@@ -75,3 +75,11 @@
 * Product Calgary: https://www.meetup.com/ProductCalgary/
 * Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
 * Calgary .NET Group: https://www.meetup.com/Calgary-net-User-Group/
+
+**Vancouver**
+* Vancouver Software Development Managers: https://www.meetup.com/Vancouver-Software-Development-Managers/
+* Vancouver JavaScript Developers: https://www.meetup.com/vancouver-javascript-developers/
+* Vancouver Android Developers: https://www.meetup.com/van-android-developers/
+* TechTalent BC: https://www.meetup.com/Tech-talent-meetup/
+* .NET Users of BC: https://www.meetup.com/NET-User-Group-of-BC/
+* Woman who code Vancouver: https://www.meetup.com/Women-Who-Code-Vancouver/
