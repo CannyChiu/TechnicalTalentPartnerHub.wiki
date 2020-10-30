@@ -39,6 +39,14 @@
 * Toronto Cloud Native Development Meetup: https://www.meetup.com/Toronto-Cloud-Native-Development-Meetup/
 * Mississauga Software Developer: https://www.meetup.com/Mississauga-Software-Devs/
 
+Ottawa
+* Ottawa DevOps Group: https://www.meetup.com/DevOps-Ottawa/
+* ProductTank Ottawa: https://www.meetup.com/ProductTank-Ottawa/
+* Ottawa ReactJS: https://www.meetup.com/Ottawa-ReactJS-Meetup/
+* DrupalYOW: https://www.meetup.com/DrupalYOW/
+* SaaS Ottawa: https://www.meetup.com/SaaSOtt/
+
+
 Slack Groups!
 * Women in Data Engineering - AISC
 * CodePenOttawa
