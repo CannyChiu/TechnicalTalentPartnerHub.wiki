@@ -58,26 +58,10 @@ Montreal
 * React Native: https://www.meetup.com/React-MTL/
 * Docker Montreal: https://www.meetup.com/Docker-Montreal/
 * Angular Montreal: https://www.meetup.com/Angular-Montreal/
+* SiteCore User Group Montreal: https://www.meetup.com/Montreal-Sitecore-User-Group/
 
-Slack Groups!
-* Women in Data Engineering - AISC
-* CodePenOttawa
-* DevChat 
-* Drupal 
-* GDG Toronto Android
-* iOS Developers
-* Microsoft Developers Chat
-* MindtheProduct
-* Ministry of Testing
-* React Native Creative
-* TechTO Insiders
-* TorontoJS
-* Umbraco
-* UX Mastery
-* Vancouver Developers
-* Write the Docs
-
-
-
-
-
+Halifax
+* Halifax Angular: https://www.meetup.com/Halifax-Angular-Meetup/
+* Halifax ReactJS: https://www.meetup.com/Halifax-ReactJS-Meetup/
+* Halifax Product Management: https://www.meetup.com/Halifax-Product-Management-Meetup-Group/
+* DevOps Halifax: https://www.meetup.com/DevOps-Halifax/
