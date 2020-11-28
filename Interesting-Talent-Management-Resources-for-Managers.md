@@ -3,3 +3,5 @@ The power of referrals: https://hbr.org/2020/05/build-a-stronger-employee-referr
 LinkedIn Economic Graphs: https://economicgraph.linkedin.com/workforce-data#view-all/by-year
 
 Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
+
+Company Insights: https://craft.co/
