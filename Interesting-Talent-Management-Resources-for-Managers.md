@@ -7,3 +7,5 @@ Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Sco
 Company Insights: https://craft.co/
 
 Acquisitions: https://www.crunchbase.com/
+
+Layoffs: https://layoffs.fyi/tracker/
