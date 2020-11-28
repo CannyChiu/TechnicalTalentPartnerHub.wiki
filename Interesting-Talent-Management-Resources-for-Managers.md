@@ -5,3 +5,5 @@ LinkedIn Economic Graphs: https://economicgraph.linkedin.com/workforce-data#view
 Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
 
 Company Insights: https://craft.co/
+
+Acquisitions: https://www.crunchbase.com/
