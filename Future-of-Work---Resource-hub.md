@@ -5,6 +5,8 @@
 * LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
 
 * Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
+* McKinsey - The State of AI in 2020: https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/global-survey-the-state-of-ai-in-2020
+* StackOverflow: https://insights.stackoverflow.com/survey/2020
 
 
 **Company Specific Resources**
