@@ -2,11 +2,13 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
-*** Catalyst***
+**Catalyst** 
+CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
 * https://www.edx.org/school/catalystx
 
 **D&I LinkedIn Learning Path:**
 LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging for All" - great 5 hour learning path that digs into unconscious bias, creating inclusive conversations, communicating across different cultures and more.
+
 **Link:** https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
 
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
