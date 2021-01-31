@@ -8,6 +8,7 @@
 * Deloitte 2021 Human Capital Trends: https://www2.deloitte.com/us/en/insights/focus/human-capital-trends.html
 * McKinsey - The State of AI in 2020: https://www.mckinsey.com/business-functions/mckinsey-analytics/our-insights/global-survey-the-state-of-ai-in-2020
 * StackOverflow: https://insights.stackoverflow.com/survey/2020
+* Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
 
 **Company Specific Resources**
