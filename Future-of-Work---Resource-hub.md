@@ -10,6 +10,8 @@
 * StackOverflow: https://insights.stackoverflow.com/survey/2020
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
+**Technology Specific**
+* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
 **Company Specific Resources**
 * Company Insights: https://craft.co/
