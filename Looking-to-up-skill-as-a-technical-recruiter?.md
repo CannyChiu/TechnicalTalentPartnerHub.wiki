@@ -8,6 +8,10 @@
 * "Powerful" - Patty McCord
 * "To Sell is Human" - Daniel H. Pink
 * "The Fourth Industrial Revolution" - Klaus Schwab
+* "Carry That Quota" - Jesse Rothstein
+* "UltraLearning" - Scott Young
+* "Never Split the Difference" - Chris Voss
+* "Work Rules! Insights from Google" - Laszlo Bock
 
 **Communities:**
 
