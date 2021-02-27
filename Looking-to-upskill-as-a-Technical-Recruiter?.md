@@ -19,7 +19,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020 -> Great if you're thinking of trying to identify more niche talent pools outside of the big North American cities
 * StackOverflow: https://insights.stackoverflow.com/survey/2020 -> Every year, I take the time to look through Stack's report to better understand what's happening in the world of Software Development
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
-* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
+* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter -> I always love reviewing Thoughtworks' white papers on emerging technologies, it helps me understand the talent needed down the line
 
 **Books:**
 * "Powerful" - Patty McCord -> LOVE this book. I align very much with Patty's approach as a talent partner.
@@ -35,8 +35,8 @@ I find recruiting for Engineering & Product quite different from non-technical r
 
 **Additional Product & Engineering type books:**
 * "The Phoenix Project" 
-* "INSPIRED: How to create Tech Products customers LOVE"
-* "Accelerate: Building and Scaling High Performing Technology Organizations" -> great resource for understanding the challenges/opportunities of building a strong engineering organization
+* "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
+* "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech
