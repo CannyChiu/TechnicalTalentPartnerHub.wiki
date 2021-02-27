@@ -1,11 +1,25 @@
 The world of recruiting continues to evolve with the future of work and I've noticed a very large growth in technical recruiting.
 I find recruiting for Engineering & Product quite different from non-technical roles so I wanted to share some of the resources that I have found useful! If you know of any other interesting resources, please feel free to reach out to me and I will include it below!
 
-**Podcasts:**
-* PLURALSIGHT: All Hands on Tech
-* MATT ALDER: Recruiting Future
-* HIRED: Talk Talent To Me
-* Tech Recruitment: Michael Juhas
+**Communities:**
+* TechRecruit/TalentCongress: https://www.techrecruit.io/ -> Stacy has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their toolkit for the sourcing audience.
+* Recruiting Brainfood: https://www.recruitingbrainfood.com/ -> Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles.
+* ThePeoplePeopleGroup:https://www.thepeoplepeoplegroup.com/ -> For my Toronto HR folks, PPG is an awesome slack community for networking and resource sharing among Toronto-based Human Resources Professionals
+* The Sourcing Method by Shally Steckerl - great for next level sourcing tips!
+* DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
+
+**Video/E-Learning Resources:**
+* WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode - great videos and content to understand the various aspects of information technology!
+* Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos - Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters to be stronger talent partners to engineering, I love how he explains various technical concepts. He also creates technology mind maps that help explain the various relationships between frameworks/software development languages.
+* Holistica IT Training: https://holistica.co.uk/ - Ayub is fantastic, I know he's based in the UK and primarily focuses on training UK recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
+
+
+**Interesting Whitepapers:**
+* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
+* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
+* StackOverflow: https://insights.stackoverflow.com/survey/2020
+* Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
+* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
 **Books:**
 * "Powerful" - Patty McCord
@@ -24,24 +38,8 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "INSPIRED: How to create Tech Products customers LOVE"
 * "Accelerate: Building and Scaling High Performing Technology Organizations" 
 
-**Communities:**
-* TechRecruit/TalentCongress: https://www.techrecruit.io/ -> Stacy has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their toolkit for the sourcing audience.
-* Recruiting Brainfood: https://www.recruitingbrainfood.com/ -> Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles.
-* ThePeoplePeopleGroup:
-* The Sourcing Method by Shally Steckerl - great for next level sourcing tips!
-* DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
-
-**Video/E-Learning Resources:**
-* WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode - great videos and content to understand the various aspects of information technology!
-* Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos - Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters to be stronger talent partners to engineering, I love how he explains various technical concepts. He also creates technology mind maps that help explain the various relationships between frameworks/software development languages.
-* Holistica IT Training: https://holistica.co.uk/ - Ayub is fantastic, I know he's based in the UK and primarily focuses on training UK recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
-
-
-**Interesting Whitepapers:**
-* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
-* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
-* StackOverflow: https://insights.stackoverflow.com/survey/2020
-* Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
-* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
-
-
+**Podcasts:**
+* PLURALSIGHT: All Hands on Tech
+* MATT ALDER: Recruiting Future
+* HIRED: Talk Talent To Me
+* Tech Recruitment: Michael Juhas
