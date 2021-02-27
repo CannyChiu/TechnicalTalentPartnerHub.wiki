@@ -26,8 +26,11 @@
 * Recruiting Brainfood
 * ThePeoplePeopleGroup:
 * OneReq:
+* The Sourcing Method by Shally Steckerl - great for next level sourcing tips!
 
 **Youtube Playlists:**
+* WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode - great videos and content to understand the various aspects of information technology!
+* Geekruiter Playlist: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos
 
 
 **Interesting Whitepapers:**
