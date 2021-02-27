@@ -26,9 +26,10 @@ I find recruiting for Engineering & Product quite different from non-technical r
 
 **Communities:**
 * TechRecruit/TalentCongress: https://www.techrecruit.io/ -> Stacy has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their toolkit for the sourcing audience.
-* Recruiting Brainfood: 
+* Recruiting Brainfood: https://www.recruitingbrainfood.com/ -> Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles.
 * ThePeoplePeopleGroup:
 * The Sourcing Method by Shally Steckerl - great for next level sourcing tips!
+* DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
 
 **Video/E-Learning Resources:**
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode - great videos and content to understand the various aspects of information technology!
