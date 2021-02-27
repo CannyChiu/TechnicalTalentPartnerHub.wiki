@@ -11,8 +11,8 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode -> great videos and content to understand the various aspects of information technology!
 * Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos -> Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters. He delivers various trainings through boot camps, mind maps, booklets, etc. I used alot of his content to understand the various relationships across technologies/languages/frameworks/tools.
 * Holistica IT Training: https://holistica.co.uk/ -> Ayub is fantastic, I know he's based in the UK and primarily focuses on training technical recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
-* LinkedIn Learning: https://www.linkedin.com/learning/ ->
-
+* LinkedIn Learning: https://www.linkedin.com/learning/ -> I'm a huge fan of LinkedIn Learning - I find it's a great resource for all of the soft skills required for successful recruiting (communication skills, problem solving, data analysis, negotiation, project management, diversity, inclusion & belonging, and more). Some public libraries provide LinkedIn Learning subscriptions so you may be able to get the above resource for free.
+* 
 
 **Interesting Whitepapers:**
 * LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
