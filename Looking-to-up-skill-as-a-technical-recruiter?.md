@@ -35,6 +35,14 @@
 
 
 **Interesting Whitepapers:**
-* 
+* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
+
+* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
+
+* StackOverflow: https://insights.stackoverflow.com/survey/2020
+
+* Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
+
+* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
 
