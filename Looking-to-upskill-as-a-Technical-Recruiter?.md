@@ -15,9 +15,9 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * AIRS Courses: https://airsdirectory.com/collections/certifications -> When I started in recruiting, I ended up taking both the CIR and PRC certifications through AIRS. Gave great insights on sourcing via Boolean strings and the foundational knowledge of being a Talent Acquisition Partner.
 
 **Interesting Whitepapers:**
-* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
-* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020
-* StackOverflow: https://insights.stackoverflow.com/survey/2020
+* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero -> Interesting data that helps understand what sort of roles to pipeline for 
+* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020 -> Great if you're thinking of trying to identify more niche talent pools outside of the big North American cities
+* StackOverflow: https://insights.stackoverflow.com/survey/2020 -> Every year, I take the time to look through Stack's report to better understand what's happening in the world of Software Development
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 * ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 
@@ -29,14 +29,14 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "UltraLearning" - Scott Young
 * "Never Split the Difference" - Chris Voss -> If you're looking to up your negotiation game, definitely recommend this one
 * "Work Rules! Insights from Google" - Laszlo Bock -> Super interesting if you're looking to understand some of the human resources methodologies of one of the biggest global technology companies in the world
-* "Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder -> 
-* "Full Stack Recruiter" - Jan Tegze -> great for sourcing! Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
+* "Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder -> Takes your Recruiting/Sourcing tools knowledge to the next level, I learned all about contact finding tools, recruiting automation, boolean string builders, data scraping and more!
+* "Full Stack Recruiter" - Jan Tegze -> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
 * "How to Speak Tech" - Vinay Trivedi
 
 **Additional Product & Engineering type books:**
-* "The Phoenix Project"
+* "The Phoenix Project" 
 * "INSPIRED: How to create Tech Products customers LOVE"
-* "Accelerate: Building and Scaling High Performing Technology Organizations" 
+* "Accelerate: Building and Scaling High Performing Technology Organizations" -> great resource for understanding the challenges/opportunities of building a strong engineering organization
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech
