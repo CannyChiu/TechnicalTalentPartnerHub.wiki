@@ -28,9 +28,10 @@
 * OneReq:
 * The Sourcing Method by Shally Steckerl - great for next level sourcing tips!
 
-**Youtube Playlists:**
+**Video/E-Learning Resources:**
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode - great videos and content to understand the various aspects of information technology!
-* Geekruiter Playlist: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos
+* Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos - Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters to be stronger talent partners to engineering, I love how he explains various technical concepts. He also creates technology mind maps that help explain the various relationships between frameworks/software development languages.
+* Holistica IT Training: Ayub is fantastic, I know he's based in the UK and primarily focuses on training UK recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
 
 
 **Interesting Whitepapers:**
