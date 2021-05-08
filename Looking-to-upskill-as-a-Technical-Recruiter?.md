@@ -8,6 +8,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
 
 **Video/E-Learning Resources:**
+* Mozilla Developer Resources - great for understanding frameworks: https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Web_frameworks#a_few_good_web_frameworks
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode -> great videos and content to understand the various aspects of information technology!
 * Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos -> Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters. He delivers various trainings through boot camps, mind maps, booklets, etc. I used alot of his content to understand the various relationships across technologies/languages/frameworks/tools.
 * Holistica IT Training: https://holistica.co.uk/ -> Ayub is fantastic, I know he's based in the UK and primarily focuses on training technical recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
