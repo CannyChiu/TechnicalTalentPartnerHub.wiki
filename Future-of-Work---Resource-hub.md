@@ -10,6 +10,7 @@
 * Stanford Report: 2021 AI Index Report: https://aiindex.stanford.edu/report/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 * StackOverflow: https://insights.stackoverflow.com/survey/2020
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
+* 52 Labor Cost and Performance Benchmarks Every HR Professional Should Know: https://www.hcmi.co/post/labor-costs-statistics?utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter#viewer-806g
 
 **Technology Specific**
 * ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
