@@ -63,6 +63,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
+* Additional Organizations: https://learntocodewith.me/posts/13-places-women-learn-code/
 
 Youtube
 * Desmond Cole: The Skin W're In: https://www.youtube.com/watch?v=msoBTIv1VqM
