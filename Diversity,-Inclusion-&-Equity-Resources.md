@@ -24,6 +24,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Operation Code
 
 **Articles:**
+* **On D,E,I terminology:** https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
 * **On what privilege can look like in day-to-day actions:** https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
 * **On the impact of mispronouncing names:** https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
 * **On what our white allies can do to support us:** https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234 
