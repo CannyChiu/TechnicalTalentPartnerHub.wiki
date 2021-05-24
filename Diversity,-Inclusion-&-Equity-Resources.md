@@ -65,5 +65,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Veterans Who Code (Military Veterans in Tech - CAN)
 * Additional Organizations: https://learntocodewith.me/posts/13-places-women-learn-code/
 
+
 Youtube
 * Desmond Cole: The Skin W're In: https://www.youtube.com/watch?v=msoBTIv1VqM
+* Diversifytech: https://www.diversifytech.co/hire/software-engineering
