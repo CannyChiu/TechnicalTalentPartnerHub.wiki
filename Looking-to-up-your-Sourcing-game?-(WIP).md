@@ -75,4 +75,34 @@ https://cse.google.com/cse?cx=009462381166450434430:t9wbadbno5o#gsc.tab=0
 Developer Resumes Profiles:
 https://cse.google.com/cse?cx=009462381166450434430:frzo6adfjso#gsc.tab=0
 
+* Meet-up Boolean strings
+
+You can also add more keywords if you are trying to narrow your results. Example: site:meetup.com inurl:members intitle:London intitle:Java J2EE
+site:meetup.com Developer (Java OR AngularJS)
+You will need to use the site: operator together with the URL of that group and /members at the end of the URL, together with keywords that you would like to target. Example: site:>meetup.com/GROUP NAME/members Blockchain
+
+Facebook Boolean strings
+By adding this “to present” phrase to your search string, you can target people who are currently working in that role. 
+Example: site:facebook.com "Graphic designer" "profile photo" "to present" -inurl:people -inurl:watch -inurl:posts
+
+VKontakte VK (VKontakte, VK.com or “ВКонтакте”) is the largest European social network, with more than 100 million active users. This is the Russian alternative to Facebook and this social site is available in numerous languages, but it is predominantly used by those who write and speak Russian.
+
+Github-Xray searches
+This tactic will target any resume folders, regardless of the username or folder title. Example: site:github.com/*/resume 
+Example: site:github.io/*/resume
+Example: (site:*github.io OR site:*github.com) intitle:contact
+Targeting contact folders and pages could show you both the email addresses and phone numbers of GitHub users.
+Example: site:github.com "looking for a job" London
+
+Stack Overflow searches
+Example: site:stackoverflow.com/users javascript jquery CSS
+However, not all Stack Overflow users will fill in the city on their profile. To overcome that, you need to use the name of the country in your search string: Example: site:stackoverflow.com/users "United Kingdom"
+
+If you are looking for developers with a LinkedIn profile, you can replace “website” with “linkedin.com.” This will yield search results for people with a LinkedIn profile mentioned on their Stack Overflow profile page. Example: site:stackoverflow.com/users intext:"linkedin.com" -inurl:(jobs|company|cities|meetup|blog)
+
+If you are looking for somebody who has worked as a developer in London with experience in Java or PHP, the basic search for Stack Overflow profiles will look like this: Example: site:stackoverflow.com/users London (Java OR PHP)
+
+Stack Exchange - master community
+First, visit this page: https://data.stackexchange.com/stackoverflow/query/new
+
 
