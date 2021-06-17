@@ -19,3 +19,20 @@ https://insights.dice.com/report/build-better-boolean-searches-strings/
 * https://slofile.com/
 * https://docs.google.com/spreadsheets/d/1q5MYDpjC4K66V9bZfUjxsGODxmfo3OixkpHiku4HZyA/edit#gid=423327579
 * https://whatsmyname.app/
+
+Cool Chrome Extensions:
+* RecruiterWand
+* OctoHR
+* RocketReach
+* InstantDataScraper
+* BOOL - Boolean Search Tool
+* Vidyard
+* Multihighlight
+* Prokeys
+* GlossaryTech
+* GithubEmail
+* Phantombuster
+
+
+
+
