@@ -15,3 +15,4 @@ https://octohunt.com/
 https://learntocodewith.me/posts/13-places-women-learn-code/
 
 https://toggl.com/blog/candidate-sourcing
+https://codingcompetitions.withgoogle.com/codejam
