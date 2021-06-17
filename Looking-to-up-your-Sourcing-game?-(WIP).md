@@ -55,5 +55,6 @@ Tips for Inmail Messages
 •	Call To Action
 •	look for memes to get reactions!!!!!
 
-https://medium.com/@helloantonova/9-free-productivity-tools-for-sourcers-d0bd33cb1885
+* https://medium.com/@helloantonova/9-free-productivity-tools-for-sourcers-d0bd33cb1885
+* http://gender-decoder.katmatfield.com/
 
