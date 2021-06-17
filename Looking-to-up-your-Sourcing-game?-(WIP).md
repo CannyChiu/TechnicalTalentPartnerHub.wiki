@@ -104,5 +104,15 @@ If you are looking for somebody who has worked as a developer in London with exp
 
 Stack Exchange - master community
 First, visit this page: https://data.stackexchange.com/stackoverflow/query/new
+facesaerch.com -> reverse image search
+Recruiter Wand -> 548 users -> he added around 25 recruiter templates
+buymeacoffee -> networking site -> try to Xray them
+git-awards.com -> you can see the highest ranked developers by language/location -> check it out
+stackshare.io -> shows you the tech stack of each company
+Octohunt -> indeed directory of candidates 
+You can Xray crunchbase to get all of the lists -> TRY THIS
+"Hacker news who wants to be hired" -> monthly directory of technology candidates that are looking for jobs (name/email/resume/tech stack)
+slofile.com -> massive directory of available slack communities
+Justicemap -> visualize race by community/geography
 
 
