@@ -33,6 +33,27 @@ Cool Chrome Extensions:
 * GithubEmail
 * Phantombuster
 
+Boolean Strings
+•	intitle:resume site:github.* javascript engineer
+•	site:slideshare.net resume “developer”
+•	(intitle:resume OR inurl:resume OR intitle:cv OR inurl:cv OR intitle:vitae OR inurl:vitae)
+•	((“object oriented design” OR “ood” OR “design patterns” OR “design pattern” OR “software design”) AND (“java” OR “python” OR “c++” OR “c#” ) AND (“system architecture” OR “distributed systems” OR “algorithms” OR “subversion” OR “software development” OR “software engineering” ))
+•	Dev.to site:dev.to intitle:dev.profile (“data science|scientist”)
+•	HackerRank site:hackerrank.com/profile (python sql OR python nosql)
+•	site:docs.google.com/ “layoff list*”
+•	Ask HN: Who wants to be hired? (“October” OR “September” OR “November” OR “December” OR “January”) AND “2019”
+Tools to play around with: 
+•	https://www.developerdb.com/
+•	EmailOnGitHub Chrome - contact email tool for Github
+•	GlossaryTech - resource tool
+
+Tips for Inmail Messages
+•	Subject line - keep it below 30 characters
+•	Paragraph #1 - explain why you are reaching out, how you found them, share their blog/portfolio/social media in this paragraph
+•	Paragraph #2 - talk about the role, expectations, etc.
+•	Paragraph #3- talk about our employee value proposition/EVP, 
+•	Call To Action
+•	look for memes to get reactions!!!!!
 
 
 
