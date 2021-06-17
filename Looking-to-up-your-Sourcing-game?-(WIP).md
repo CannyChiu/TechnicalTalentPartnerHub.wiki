@@ -16,3 +16,4 @@ https://learntocodewith.me/posts/13-places-women-learn-code/
 
 https://toggl.com/blog/candidate-sourcing
 https://codingcompetitions.withgoogle.com/codejam
+https://www.easyleadz.com/prospect/?hit-request=fc5d46a9-e768-465f-a85f-d28fca43eb60
