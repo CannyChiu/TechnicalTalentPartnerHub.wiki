@@ -57,4 +57,22 @@ Tips for Inmail Messages
 
 * https://medium.com/@helloantonova/9-free-productivity-tools-for-sourcers-d0bd33cb1885
 * http://gender-decoder.katmatfield.com/
+XRay LinkedIn CSE:
+https://cse.google.com/cse?cx=009462381166450434430:kwwjwj9bliu#gsc.tab=0
+
+Veteran Search CSE:
+https://cse.google.com/cse?cx=012951739560700154499:c9hqakgfhvr#gsc.tab=0
+
+Women on LinkedIn CSE:
+https://cse.google.com/cse?cx=009462381166450434430:6lm5zrqbq1p#gsc.tab=0&gsc.q=h&gsc.sort=
+
+Github XRay CSE:
+https://cse.google.com/cse?cx=009462381166450434430:kwwjwj9bliu#gsc.tab=0
+
+DEVTO Profiles:
+https://cse.google.com/cse?cx=009462381166450434430:t9wbadbno5o#gsc.tab=0
+
+Developer Resumes Profiles:
+https://cse.google.com/cse?cx=009462381166450434430:frzo6adfjso#gsc.tab=0
+
 
