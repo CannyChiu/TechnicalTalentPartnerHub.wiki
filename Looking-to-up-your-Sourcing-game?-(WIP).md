@@ -18,3 +18,4 @@ https://insights.dice.com/report/build-better-boolean-searches-strings/
 * https://www.hrdive.com/news/salary-history-ban-states-list/516662/
 * https://slofile.com/
 * https://docs.google.com/spreadsheets/d/1q5MYDpjC4K66V9bZfUjxsGODxmfo3OixkpHiku4HZyA/edit#gid=423327579
+* https://whatsmyname.app/
