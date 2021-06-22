@@ -21,6 +21,7 @@ https://insights.dice.com/report/build-better-boolean-searches-strings/
 * https://whatsmyname.app/
 
 Cool Chrome Extensions:
+https://wizardsourcer.com/tools/
 * RecruiterWand
 * OctoHR
 * RocketReach
