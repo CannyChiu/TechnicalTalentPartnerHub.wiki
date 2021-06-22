@@ -29,6 +29,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "The Fourth Industrial Revolution" - Klaus Schwab -> great insights into where the world may head
 * "Carry That Quota" - Jesse Rothstein -> this really resonated, recruiting is definitely a hybrid between sales and human resources and is not an easy job
 * "UltraLearning" - Scott Young
+* "GAP Selling" - Keenan
 * "Never Split the Difference" - Chris Voss -> If you're looking to up your negotiation game, definitely recommend this one
 * "Work Rules! Insights from Google" - Laszlo Bock -> Super interesting if you're looking to understand some of the human resources methodologies of one of the biggest global technology companies in the world
 * "Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder -> Takes your Recruiting/Sourcing tools knowledge to the next level, I learned all about contact finding tools, recruiting automation, boolean string builders, data scraping and more!
