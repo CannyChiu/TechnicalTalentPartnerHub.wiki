@@ -43,8 +43,11 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * National Society of Black Engineers (Black Professionals in Tech - CAN/US)
 * Ascend Canada (Asian Professionals - CAN/US)
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
-**Women in Technology Communities**
+* NPower (Underrepresented communities in Tech - CAN/US)
+* Techqueria | Latinx in Tech (Underrepresented communities in Tech - US)
+* ACCES Employment (Newcomers in Tech - CAN)
 
+### * **Women in Technology Communities**
 * Move The Dial (Women in Tech - CAN/US)
 * Tech Teahouse (Women in Tech - CAN)
 * Women in Tech Network (Women in Tech - Global)
@@ -53,17 +56,22 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Women in Communications and Technology (Women in Tech - CAN)
 * Women in Tech Scotland (Women in Tech - UK)
 * Women's Society of Cyberjutsu (Women in Tech - US)
+
+### *** LGBTQ2+ Communities in Tech **
 * VentureOut (LGBTQ2A+ in Tech - CAN)
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
 * Lesbians in Tech (LGBTQ2A+ in Tech - US)
 * Out in Tech (LGBTQ2A+ in Tech - US)
+
+### *** Communities with different abilities in Tech**
 * LimeConnect (Students with different abilities - CAN/US)
-* NPower (Underrepresented communities in Tech - CAN/US)
-* Techqueria | Latinx in Tech (Underrepresented communities in Tech - US)
-* ACCES Employment (Newcomers in Tech - CAN)
+
+### *** Indigenous Communities in Tech**
 * Technology Council (Indigenous communities in Tech - CAN)
 * American Indian Science and Engineering Society (Indigenous communities in Tech - US)
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
+
+### *** Military Communities in Tech**
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
 
