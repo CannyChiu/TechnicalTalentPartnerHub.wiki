@@ -57,6 +57,8 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Women in Tech Scotland (Women in Tech - UK)
 * Women's Society of Cyberjutsu (Women in Tech - US)
 * Women in Tech (Global): https://women-in-tech.org/
+* ADA's List (EMEA): https://www.adaslist.co/about
+* PowerToFly (NA): https://powertofly.com/
 
 ### *** LGBTQ2+ Communities in Tech **
 * VentureOut (LGBTQ2A+ in Tech - CAN)
