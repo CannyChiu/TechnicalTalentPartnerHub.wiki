@@ -56,6 +56,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Women in Communications and Technology (Women in Tech - CAN)
 * Women in Tech Scotland (Women in Tech - UK)
 * Women's Society of Cyberjutsu (Women in Tech - US)
+* Women in Tech (Global): https://women-in-tech.org/
 
 ### *** LGBTQ2+ Communities in Tech **
 * VentureOut (LGBTQ2A+ in Tech - CAN)
