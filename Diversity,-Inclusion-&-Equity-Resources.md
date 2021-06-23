@@ -35,7 +35,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * *****On the challenges of women in technology****: https://www.hiremorewomenintech.com/
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
-**BIPOC Communities in Tech**
+### * **BIPOC Communities in Tech**
 * DevColor (Black Professionals in Tech - US)
 * Technologists of Color (Black Professionals in Tech - US)
 * BIT - Blacks in Technology (Black Professionals in Tech - US)
