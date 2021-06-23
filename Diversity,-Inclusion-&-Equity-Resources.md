@@ -33,8 +33,6 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
 * **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 * *****On the challenges of women in technology****: https://www.hiremorewomenintech.com/
-* A**nti-racism resources:** file:///C:/Users/P1250D0/Downloads/Anti-racism%20resources.pdf
-
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 * Diversify Tech -Crowd sourced community site (All groups within tech)
@@ -47,6 +45,8 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * North American Association of Asian Professionals (Asian Professionals - CAN/US)
 * Move The Dial (Women in Tech - CAN/US)
 * Tech Teahouse (Women in Tech - CAN)
+* Women in Tech Network (Women in Tech - Global)
+* Women Who Code (Women in Tech - Global)
 * Latinas in Computing (Women in Tech - US)
 * Women in Communications and Technology (Women in Tech - CAN)
 * Women in Tech Scotland (Women in Tech - UK)
@@ -64,11 +64,8 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
-* Additional Organizations: https://learntocodewith.me/posts/13-places-women-learn-code/
 
 https://relocate.me/blog/online-communities/women-in-tech-the-great-big-list-of-communities-by-country/?fbclid=IwAR2Az31Twrl0bg_vne2ICCUDNyQpUimKToWX0pTmoB7ZGOTOz8Kk5BM14Q0&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter#anchor-5
 
 
-Youtube
-* Desmond Cole: The Skin W're In: https://www.youtube.com/watch?v=msoBTIv1VqM
-* Diversifytech: https://www.diversifytech.co/hire/software-engineering
+
