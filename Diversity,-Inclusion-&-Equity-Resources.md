@@ -74,13 +74,16 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 * Out in Tech (LGBTQ2A+ in Tech - US): https://outintech.com/
 
 ### *** Communities with different abilities in Tech**
-* LimeConnect (Students with different abilities - CAN/US)
+* LimeConnect (Students with different abilities - CAN/US): https://www.limeconnect.com/
 
 ### *** Indigenous Communities in Tech**
-* Technology Council (Indigenous communities in Tech - CAN)
-* American Indian Science and Engineering Society (Indigenous communities in Tech - US)
-* Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN)
+* Technology Council (Indigenous communities in Tech - CAN): https://technologycouncil.ca/
+* American Indian Science and Engineering Society (Indigenous communities in Tech - US): https://www.aises.org/
+* Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN): https://ciit.io/
 
 ### *** Military Communities in Tech**
-* Operation Code (Military Veterans in Tech - US)
-* Veterans Who Code (Military Veterans in Tech - CAN)
+* Operation Code (Military Veterans in Tech - US): https://operationcode.org/
+* Veterans Who Code (Military Veterans in Tech - CAN): https://vetswhocode.io/
+* Solders in Tech (Military Veterans in Tech - CAN): https://www.rolandgossagefoundation.com/soldiersintech
+
+
