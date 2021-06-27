@@ -41,16 +41,16 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 ### * **BIPOC Communities in Tech**
-* DevColor (Black Professionals in Tech - US)
-* Technologists of Color (Black Professionals in Tech - US)
-* BIT - Blacks in Technology (Black Professionals in Tech - US)
-* BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US)
-* National Society of Black Engineers (Black Professionals in Tech - CAN/US)
-* Ascend Canada (Asian Professionals - CAN/US)
-* North American Association of Asian Professionals (Asian Professionals - CAN/US)
-* NPower (Underrepresented communities in Tech - CAN/US)
-* Techqueria | Latinx in Tech (Underrepresented communities in Tech - US)
-* ACCES Employment (Newcomers in Tech - CAN)
+* DevColor (Black Professionals in Tech - US): https://devcolor.org/
+* Technologists of Color (Black Professionals in Tech - US):https://www.linkedin.com/company/techsofcolor/
+* BIT - Blacks in Technology (Black Professionals in Tech - US): https://www.blacksintechnology.net/
+* BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US): https://www.bptn.ca/
+* National Society of Black Engineers (Black Professionals in Tech - CAN/US): https://www.nsbe.org/
+* Ascend Canada (Asian Professionals - CAN/US): https://www.ascendleadership.org/
+* North American Association of Asian Professionals (Asian Professionals - CAN/US): https://to.naaap.org/
+* NPower (Underrepresented communities in Tech - CAN/US): https://npowercanada.ca/
+* Techqueria | Latinx in Tech (Underrepresented communities in Tech - US): https://techqueria.org/
+* ACCES Employment (Newcomers in Tech - CAN): https://accesemployment.ca/
 
 ### * **Women in Technology Communities**
 * Move The Dial (Women in Tech - CAN/US)
