@@ -41,6 +41,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 * Looking to learn more about agile? https://agilemanifesto.org/
+* What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech
