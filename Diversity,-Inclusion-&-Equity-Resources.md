@@ -34,9 +34,12 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * **On Intersectionality:** https://time.com/5560575/intersectionality-theory/
 * **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 * **50 Cognitive Biases in the Modern world:** https://www.visualcapitalist.com/50-cognitive-biases-in-the-modern-world/
+* **Global Diversity & Inclusion Benchmarks (GBIB framework on assessing organization's DEI practices): **https://centreforglobalinclusion.org/The-Centre/gdib-model/
+* 
 * **On the challenges of women in technology****: https://www.hiremorewomenintech.com/
 * **On the challenges created for the Indigenous community by the Indian Act:** https://www.youtube.com/watch?v=OhBrq7Ez-rQ 
 * **On the Truth & Reconciliation Act (Canada):** https://nctr.ca/
+
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 ### * **BIPOC Communities in Tech**
