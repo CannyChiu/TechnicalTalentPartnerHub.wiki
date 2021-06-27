@@ -24,6 +24,7 @@ LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging 
 * Operation Code
 
 **Articles:**
+* **Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian)**: https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
 * **On D,E,I terminology:** https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
 * **On what privilege can look like in day-to-day actions:** https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
 * **On the impact of mispronouncing names:** https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
