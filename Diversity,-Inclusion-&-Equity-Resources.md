@@ -55,23 +55,23 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 * ACCES Employment (Newcomers in Tech - CAN): https://accesemployment.ca/
 
 ### * **Women in Technology Communities**
-* Move The Dial (Women in Tech - CAN/US)
-* Tech Teahouse (Women in Tech - CAN)
-* Women in Tech Network (Women in Tech - Global)
-* Women Who Code (Women in Tech - Global)
-* Latinas in Computing (Women in Tech - US)
-* Women in Communications and Technology (Women in Tech - CAN)
-* Women in Tech Scotland (Women in Tech - UK)
-* Women's Society of Cyberjutsu (Women in Tech - US)
+* Move The Dial (Women in Tech - CAN/US): https://movethedial.com/
+* Tech Teahouse (Women in Tech - CAN): https://www.linkedin.com/company/techteahouse/
+* Women in Tech Network (Women in Tech - Global): https://www.womentech.net/en-ca
+* Women Who Code (Women in Tech - Global): https://www.womenwhocode.com/
+* Latinas in Computing (Women in Tech - US): https://latinasintech.org/
+* Women in Communications and Technology (Women in Tech - CAN): https://www.wct-fct.com/en
+* Women in Tech Scotland (Women in Tech - UK): https://www.womenintechscotland.com/
+* Women's Society of Cyberjutsu (Women in Tech - US): https://womenscyberjutsu.org/
 * Women in Tech (Global): https://women-in-tech.org/
 * ADA's List (EMEA): https://www.adaslist.co/about
 * PowerToFly (NA): https://powertofly.com/
 
 ### *** LGBTQ2+ Communities in Tech **
-* VentureOut (LGBTQ2A+ in Tech - CAN)
-* Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN)
-* Lesbians in Tech (LGBTQ2A+ in Tech - US)
-* Out in Tech (LGBTQ2A+ in Tech - US)
+* VentureOut (LGBTQ2A+ in Tech - CAN): https://www.ventureout.ca/
+* Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN): https://bridgeschool.io/
+* Lesbians in Tech (LGBTQ2A+ in Tech - US): https://lesbianswhotech.org/about/
+* Out in Tech (LGBTQ2A+ in Tech - US): https://outintech.com/
 
 ### *** Communities with different abilities in Tech**
 * LimeConnect (Students with different abilities - CAN/US)
