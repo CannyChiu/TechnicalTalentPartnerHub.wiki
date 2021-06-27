@@ -1,4 +1,4 @@
-With June being both PRIDE & Indigenous History Month in Canada, on top of the main stream dialogue on the challenges that our black communities are facing, I have been trying my best to educate myself on being a better ally and an active builder of communities. In my self-education, I've been using a number of different resources to learn about diversity & inclusion and I wanted to share these with my network.
+With June being both PRIDE & Indigenous History Month in Canada, on top of the main stream dialogue on the challenges that our BIPOC communities are facing, I have been trying my best to educate myself on being a better ally and an active builder of communities. In my self-education, I've been using a number of different resources to learn about diversity & inclusion and I wanted to share these with my network.
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
@@ -6,11 +6,7 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
 * https://www.edx.org/school/catalystx
 
-**D&I LinkedIn Learning Path:**
-LinkedIn has provided a free learning path "Diversity, Inclusion, and Belonging for All" - great 5 hour learning path that digs into unconscious bias, creating inclusive conversations, communicating across different cultures and more.
-
-**Link:** https://www.socialmediatoday.com/news/linkedin-offers-free-courses-in-diversity-and-inclusion-to-improve-communit/579255/
-
+**Want to better understand your implicit bias - try Harvard's Implicit Bias?**
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
 **Books:**
