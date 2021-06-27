@@ -10,14 +10,16 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 * https://www.businessinsider.com/free-online-courses-diversity-equity-inclusion-2020-10#diversity-inclusion-and-belonging-6: Some free courses from popular MOOC sites like LinkedIn and through various universities
 
 **Books:**
-* _"Why are all the black kids sitting together in the Cafeteria" _by Beverly Tatum
-* The Person YOU Mean To Be by Dolly Chugh 
-* Go Out of Your Way by Jodi Kovitz 
-* Inclusion Dividend: Why Investing in Diversity & Inclusion Pays off by Mark Kaplan
+* "Why are all the black kids sitting together in the Cafeteria" by Beverly Tatum
+* "The Person YOU Mean To Be" by Dolly Chugh 
+* "Go Out of Your Way" by Jodi Kovitz 
+* "Inclusion Dividend: Why Investing in Diversity & Inclusion Pays off" by Mark Kaplan
+* "Whistleblower" by Susan Fowler
 
 **Podcasts:**
 * Crescendo D&I
 * Operation Code
+* Race at Work with Porter Braswell
 
 **Articles:**
 * **Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian)**: https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
@@ -80,8 +82,3 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 ### *** Military Communities in Tech**
 * Operation Code (Military Veterans in Tech - US)
 * Veterans Who Code (Military Veterans in Tech - CAN)
-
-https://relocate.me/blog/online-communities/women-in-tech-the-great-big-list-of-communities-by-country/?fbclid=IwAR2Az31Twrl0bg_vne2ICCUDNyQpUimKToWX0pTmoB7ZGOTOz8Kk5BM14Q0&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter#anchor-5
-
-
-
