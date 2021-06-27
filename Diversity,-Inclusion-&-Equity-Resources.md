@@ -32,7 +32,7 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 * **On Inclusion in the workplace:** https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
 * **50 Cognitive Biases in the Modern world:** https://www.visualcapitalist.com/50-cognitive-biases-in-the-modern-world/
 * **Global Diversity & Inclusion Benchmarks (GBIB framework on assessing organization's DEI practices): **https://centreforglobalinclusion.org/The-Centre/gdib-model/
-* 
+* **DMIS Model (a model assessing intercultural competencies):** https://www.idrinstitute.org/dmis/
 * **On the challenges of women in technology****: https://www.hiremorewomenintech.com/
 * **On the challenges created for the Indigenous community by the Indian Act:** https://www.youtube.com/watch?v=OhBrq7Ez-rQ 
 * **On the Truth & Reconciliation Act (Canada):** https://nctr.ca/
