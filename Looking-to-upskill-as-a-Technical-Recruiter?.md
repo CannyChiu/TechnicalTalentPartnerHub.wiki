@@ -62,3 +62,4 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * [Elevate Tech Fest](https://elevate.ca/) - awesome tech conference hosted in Toronto!
 * [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
 * [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
+* [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
