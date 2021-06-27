@@ -2,13 +2,12 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
+**Want to better understand your implicit bias - try Harvard's Implicit Bias?**
+**Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
+
 **E-courses to look into** 
 * https://www.edx.org/school/catalystx: CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
 * https://www.businessinsider.com/free-online-courses-diversity-equity-inclusion-2020-10#diversity-inclusion-and-belonging-6: Some free courses from popular MOOC sites like LinkedIn and through various universities
-
-
-**Want to better understand your implicit bias - try Harvard's Implicit Bias?**
-**Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
 **Books:**
 * _"Why are all the black kids sitting together in the Cafeteria" _by Beverly Tatum
