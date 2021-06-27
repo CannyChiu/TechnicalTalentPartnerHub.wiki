@@ -2,7 +2,7 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
-**Catalyst** 
+**E-courses to look into** 
 CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
 * https://www.edx.org/school/catalystx
 
@@ -10,7 +10,7 @@ CatalystX has some wonderful courses on Unconscious bias, Leadership training, R
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
 **Books:**
-* Why are all the black kids sitting together in the Cafeteria by Beverly Tatum
+* _"Why are all the black kids sitting together in the Cafeteria" _by Beverly Tatum
 * The Person YOU Mean To Be by Dolly Chugh 
 * Go Out of Your Way by Jodi Kovitz 
 * Inclusion Dividend: Why Investing in Diversity & Inclusion Pays off by Mark Kaplan
