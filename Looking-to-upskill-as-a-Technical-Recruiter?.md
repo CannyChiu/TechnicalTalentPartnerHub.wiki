@@ -58,7 +58,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 
 **Tech Conferences & Events to Check Out!**
 * [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
-* Collision - one of North America's largest tech conferences!
-* Elevate Tech Fest - awesome tech conference hosted in Toronto!
-* Tech Toronto - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
-* Meetup.com - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
+* [Collision](https://collisionconf.com/) - one of North America's largest tech conferences!
+* [Elevate Tech Fest](https://elevate.ca/) - awesome tech conference hosted in Toronto!
+* [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
+* [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
