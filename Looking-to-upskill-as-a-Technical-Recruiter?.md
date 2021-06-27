@@ -48,3 +48,10 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * MATT ALDER: Recruiting Future
 * HIRED: Talk Talent To Me
 * Tech Recruitment: Michael Juhas
+
+**Blogs or news sites:**
+
+* BetaKit: https://betakit.com/
+* Techcrunch: https://techcrunch.com/
+* IT World Canada: https://www.itworldcanada.com/
+* CNET: https://www.cnet.com/news/
