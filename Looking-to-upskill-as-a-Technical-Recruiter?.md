@@ -55,6 +55,8 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Techcrunch: https://techcrunch.com/
 * IT World Canada: https://www.itworldcanada.com/
 * CNET: https://www.cnet.com/news/
+* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
+* InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
 
 **Tech Conferences & Events to Check Out!**
 * [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
