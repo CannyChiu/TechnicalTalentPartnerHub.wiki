@@ -44,10 +44,10 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 
 **Podcasts:**
-* PLURALSIGHT: All Hands on Tech
-* MATT ALDER: Recruiting Future
-* HIRED: Talk Talent To Me
-* Tech Recruitment: Michael Juhas
+* PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
+* MATT ALDER: Recruiting Future: https://recruitingfuture.com/
+* HIRED: Talk Talent To Me: https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/
+* Tech Recruitment- Michael Juhas: https://www.techrecruitmentpodcast.com/
 
 **Blogs or news sites:**
 
