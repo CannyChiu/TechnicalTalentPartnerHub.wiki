@@ -5,6 +5,7 @@ IN-PROGRESS:
 * Add in professional organizations
 * Add in LinkedIn groups?
 * Add in community job boards for tech candidates?
+* Add in reddit communities
 
 **Meet-ups!**
 
