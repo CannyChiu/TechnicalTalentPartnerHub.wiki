@@ -1,6 +1,7 @@
 **The Economy**
 
 * LinkedIn Economic Graphs: https://economicgraph.linkedin.com/workforce-data#view-all/by-year
+* Indeed - State of the Labour Market: https://www.hiringlab.org/en-ca/category/state-of-the-labour-market/
 
 * LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero
 
