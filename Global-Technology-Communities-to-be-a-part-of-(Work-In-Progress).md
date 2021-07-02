@@ -1,3 +1,11 @@
+IN-PROGRESS:
+* Re-order the below meet-ups to skill set based organizations rather than location based (due to the changing world of remote work) 
+* Add in additional DEI technology organizations (pull from existing Wiki)
+* Add in slack communities (slofile.com)
+* Add in professional organizations
+* Add in LinkedIn groups?
+* Add in community job boards for tech candidates?
+
 **Meet-ups!**
 
 **Toronto-KW Corridor**
