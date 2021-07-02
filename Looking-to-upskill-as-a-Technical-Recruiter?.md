@@ -40,6 +40,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "The Phoenix Project" 
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
+* Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
 * Looking to learn more about agile? https://agilemanifesto.org/
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 * Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
