@@ -50,14 +50,15 @@
 * [SLACK] KnoxDevs: https://slofile.com/slack/knoxdevs
 * [SLACK] Berlin Tech: https://slofile.com/slack/berlintechs
 * [SLACK] Frontend Brasil: https://slofile.com/slack/frontendbrasil
-* [SLACK] Microsoft Dev Chat: http://msdev.chat/
-* [SLACK] PHP Chat: https://phpchat.co/
-* [SLACK] Fintechfolk: https://slofile.com/slack/fintechfolk
-* [SLACK] EdjeJS (community of Node & .NET Devs): https://slofile.com/slack/edgejs
 * [SLACK] Silicon Prairie Tech: http://siliconprairietech.com/
 * [SLACK] AmsterdamxTech: http://amsxtech.com/community/
 * [SLACK] TechBelgium: http://techbelgium.io/
 * [SLACK] Tech Community of New Mexico: https://slofile.com/slack/nmdevs
+* [SLACK] Munich IT Meetups: https://slofile.com/slack/munichmeetups
+* [SLACK] Microsoft Dev Chat: http://msdev.chat/
+* [SLACK] PHP Chat: https://phpchat.co/
+* [SLACK] Fintechfolk: https://slofile.com/slack/fintechfolk
+* [SLACK] EdjeJS (community of Node & .NET Devs): https://slofile.com/slack/edgejs
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -76,6 +77,7 @@
 * Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
 * [SLACK] Android United: https://slofile.com/slack/android-united
 * [SLACK] AndroidChat: https://androidchat.co/
+* [SLACK] Cocoadevs: https://slofile.com/slack/cocoa-devs
 
 **Design**
 * Calgary UX: https://www.meetup.com/CalgaryUX/
@@ -110,6 +112,7 @@
 * Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
 * Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
 * [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
+* [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
@@ -121,6 +124,7 @@
 * [SLACK] Datatalks: https://datatalks.club/slack.html
 * [SLACK] AI Researchers: https://slofile.com/slack/ai-researchers
 * [SLACK] Data Science Community: https://community.dataquest.io/
+* [SLACK] Power BI User: https://slofile.com/slack/powerbiusers
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 ### * **BIPOC Communities in Tech**
