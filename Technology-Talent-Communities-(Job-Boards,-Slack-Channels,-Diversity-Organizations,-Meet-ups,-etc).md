@@ -48,8 +48,11 @@
 * [SLACK] South Florida Tech: https://palmbeachtech.org/slack
 * [SLACK] Baltimore Tech: https://slofile.com/slack/baltimoretech
 * [SLACK] Berlin Tech: https://slofile.com/slack/berlintechs
+* [SLACK] Frontend Brasil: https://slofile.com/slack/frontendbrasil
 * [SLACK] Microsoft Dev Chat: http://msdev.chat/
 * [SLACK] PHP Chat: https://phpchat.co/
+* [SLACK] Fintechfolk: https://slofile.com/slack/fintechfolk
+* [SLACK] EdjeJS (community of Node & .NET Devs): https://slofile.com/slack/edgejs
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
