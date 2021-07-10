@@ -43,6 +43,8 @@ IN-PROGRESS:
 * Houston React Native Meetup: https://www.meetup.com/Houston-React-Native-Meetup/
 * React Native NYC: https://www.meetup.com/React-Native-NYC/
 * Cleveland React: https://www.meetup.com/Cleveland-React/
+* [SLACK] Ruby on Rails Link: https://www.rubyonrails.link/
+* [SLACK] NYCTech: https://www.nyctechslack.com/
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -59,9 +61,12 @@ IN-PROGRESS:
 * Calgary IOS Developers: https://www.meetup.com/Calgary-iOS-Developers/
 * Vancouver Android Developers: https://www.meetup.com/van-android-developers/
 * Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
+* [SLACK] Android United: https://slofile.com/slack/android-united
+* [SLACK] AndroidChat: https://androidchat.co/
 
 **Design**
 * Calgary UX: https://www.meetup.com/CalgaryUX/
+* [SLACK] Designer Hangout: https://www.designerhangout.co/
 
 **Product Management**
 * Toronto Women In Product Management: https://www.meetup.com/Toronto-Women-in-Product-Management/
@@ -70,6 +75,9 @@ IN-PROGRESS:
 * ProductTank Ottawa: https://www.meetup.com/ProductTank-Ottawa/
 * Product Calgary: https://www.meetup.com/ProductCalgary/
 * Women of Product: https://www.meetup.com/WomenOfProductMTL/
+* [SLACK] Product School: https://slofile.com/slack/product-school
+* [SLACK] Mind the Product: http://slack.mindtheproduct.com/
+* [SLACK] Product Manager HQ: https://productmanagerhq.com/join-the-community/
 
 
 **Information Security/Application Security**
