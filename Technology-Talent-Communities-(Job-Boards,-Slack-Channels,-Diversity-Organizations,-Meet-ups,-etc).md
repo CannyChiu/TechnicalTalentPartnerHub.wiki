@@ -46,6 +46,10 @@
 * [SLACK] Tech London: http://www.techlondon.io/
 * [SLACK] Chicago Tech: https://chicago-tech.slack.com/join/shared_invite/zt-ehj1vdqt-Ri8o_wRbRm9cYnSbCRi4Cg#/shared-invite/email
 * [SLACK] South Florida Tech: https://palmbeachtech.org/slack
+* [SLACK] Baltimore Tech: https://slofile.com/slack/baltimoretech
+* [SLACK] Berlin Tech: https://slofile.com/slack/berlintechs
+* [SLACK] Microsoft Dev Chat: http://msdev.chat/
+* [SLACK] PHP Chat: https://phpchat.co/
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -95,6 +99,7 @@
 * Docker Montreal: https://www.meetup.com/Docker-Montreal/
 * Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
 * Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
+* [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
