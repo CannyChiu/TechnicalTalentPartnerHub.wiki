@@ -47,12 +47,17 @@
 * [SLACK] Chicago Tech: https://chicago-tech.slack.com/join/shared_invite/zt-ehj1vdqt-Ri8o_wRbRm9cYnSbCRi4Cg#/shared-invite/email
 * [SLACK] South Florida Tech: https://palmbeachtech.org/slack
 * [SLACK] Baltimore Tech: https://slofile.com/slack/baltimoretech
+* [SLACK] KnoxDevs: https://slofile.com/slack/knoxdevs
 * [SLACK] Berlin Tech: https://slofile.com/slack/berlintechs
 * [SLACK] Frontend Brasil: https://slofile.com/slack/frontendbrasil
 * [SLACK] Microsoft Dev Chat: http://msdev.chat/
 * [SLACK] PHP Chat: https://phpchat.co/
 * [SLACK] Fintechfolk: https://slofile.com/slack/fintechfolk
 * [SLACK] EdjeJS (community of Node & .NET Devs): https://slofile.com/slack/edgejs
+* [SLACK] Silicon Prairie Tech: http://siliconprairietech.com/
+* [SLACK] AmsterdamxTech: http://amsxtech.com/community/
+* [SLACK] TechBelgium: http://techbelgium.io/
+* [SLACK] Tech Community of New Mexico: https://slofile.com/slack/nmdevs
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -75,6 +80,8 @@
 **Design**
 * Calgary UX: https://www.meetup.com/CalgaryUX/
 * [SLACK] Designer Hangout: https://www.designerhangout.co/
+* [SLACK] DesignUAE: https://www.designuae.org/
+* https://adplist.org/
 
 **Product Management**
 * Toronto Women In Product Management: https://www.meetup.com/Toronto-Women-in-Product-Management/
