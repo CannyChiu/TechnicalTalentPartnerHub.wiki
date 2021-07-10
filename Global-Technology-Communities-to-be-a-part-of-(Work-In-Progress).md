@@ -94,10 +94,8 @@ IN-PROGRESS:
 * Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
 * Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
 
-
-Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)
-
-* BIPOC Communities in Tech
+**Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
+### * **BIPOC Communities in Tech**
 * DevColor (Black Professionals in Tech - US): https://devcolor.org/
 * Technologists of Color (Black Professionals in Tech - US):https://www.linkedin.com/company/techsofcolor/
 * BIT - Blacks in Technology (Black Professionals in Tech - US): https://www.blacksintechnology.net/
@@ -108,7 +106,8 @@ Some diversity and inclusion organizations to be involved with: (note: this is n
 * NPower (Underrepresented communities in Tech - CAN/US): https://npowercanada.ca/
 * Techqueria | Latinx in Tech (Underrepresented communities in Tech - US): https://techqueria.org/
 * ACCES Employment (Newcomers in Tech - CAN): https://accesemployment.ca/
-* * Women in Technology Communities
+
+### * **Women in Technology Communities**
 * Move The Dial (Women in Tech - CAN/US): https://movethedial.com/
 * Tech Teahouse (Women in Tech - CAN): https://www.linkedin.com/company/techteahouse/
 * Women in Tech Network (Women in Tech - Global): https://www.womentech.net/en-ca
@@ -120,18 +119,22 @@ Some diversity and inclusion organizations to be involved with: (note: this is n
 * Women in Tech (Global): https://women-in-tech.org/
 * ADA's List (EMEA): https://www.adaslist.co/about
 * PowerToFly (NA): https://powertofly.com/
-*** LGBTQ2+ Communities in Tech **
+
+### *** LGBTQ2+ Communities in Tech **
 * VentureOut (LGBTQ2A+ in Tech - CAN): https://www.ventureout.ca/
 * Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN): https://bridgeschool.io/
 * Lesbians in Tech (LGBTQ2A+ in Tech - US): https://lesbianswhotech.org/about/
 * Out in Tech (LGBTQ2A+ in Tech - US): https://outintech.com/
-*** Communities with different abilities in Tech**
+
+### *** Communities with different abilities in Tech**
 * LimeConnect (Students with different abilities - CAN/US): https://www.limeconnect.com/
-*** Indigenous Communities in Tech**
+
+### *** Indigenous Communities in Tech**
 * Technology Council (Indigenous communities in Tech - CAN): https://technologycouncil.ca/
 * American Indian Science and Engineering Society (Indigenous communities in Tech - US): https://www.aises.org/
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN): https://ciit.io/
-*** Military Communities in Tech**
+
+### *** Military Communities in Tech**
 * Operation Code (Military Veterans in Tech - US): https://operationcode.org/
 * Veterans Who Code (Military Veterans in Tech - CAN): https://vetswhocode.io/
 * Solders in Tech (Military Veterans in Tech - CAN): https://www.rolandgossagefoundation.com/soldiersintech
