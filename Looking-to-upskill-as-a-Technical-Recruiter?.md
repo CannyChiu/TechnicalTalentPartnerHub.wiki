@@ -36,7 +36,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "Full Stack Recruiter" - Jan Tegze -> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
 * "How to Speak Tech" - Vinay Trivedi
 
-**Additional Product & Engineering type books:**
+**Additional Product & Engineering type books & articles:**
 * "The Phoenix Project" 
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
@@ -45,6 +45,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 * Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
 * Equity 101 for Software Engineers at Big Tech and Startups: https://blog.pragmaticengineer.com/equity-for-software-engineers/?fbclid=IwAR14SNshu7cZYM7CTTan_nLkdNDHSDfuCBnJoEUEBGSGQG3uM4YGBAgRT2w&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter -> Great resource for technical recruiters or even Developers to get an understanding of equity options (very very common in tech companies)
+* **IT Career Pathing Visualization: **https://pauljerimy.com/it-career-roadmap/
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
