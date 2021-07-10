@@ -1,7 +1,7 @@
 IN-PROGRESS:
 * Add in slack communities (slofile.com)
 
-**Tech Job Boards/master reference:
+**Tech Job Boards/master reference:**
 * **https://docs.google.com/spreadsheets/d/1IUiVhhH0aWVvigoiup9MitgGmosTtE5Cx7M_OwIq5H4/edit#gid=0
 **NOTE: this was a crowd-sourced initiative and I was only one of the contributors, I do not take credit for the amazing work pulled together by the volunteers**
 * International Job Posting: https://www.recruitingbrainfood.com/big-list-of-places-to-post-jobs-globally/
