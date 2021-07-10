@@ -55,10 +55,15 @@
 * [SLACK] TechBelgium: http://techbelgium.io/
 * [SLACK] Tech Community of New Mexico: https://slofile.com/slack/nmdevs
 * [SLACK] Munich IT Meetups: https://slofile.com/slack/munichmeetups
+* [SLACK] Frontend London: https://slofile.com/slack/frontendlondon
 * [SLACK] Microsoft Dev Chat: http://msdev.chat/
 * [SLACK] PHP Chat: https://phpchat.co/
 * [SLACK] Fintechfolk: https://slofile.com/slack/fintechfolk
 * [SLACK] EdjeJS (community of Node & .NET Devs): https://slofile.com/slack/edgejs
+* [SLACK] WeLearnJS: https://slofile.com/slack/learnjs
+* [SLACK] DevChat: https://slofile.com/slack/devolio-devchat
+* [SLACK] Minneapolis, St.Paul Tech: https://slofile.com/slack/msptech
+* [SLACK] TorontoJS: https://slofile.com/slack/torontojs
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -113,6 +118,7 @@
 * Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
 * [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
 * [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
+* [SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
