@@ -1,13 +1,12 @@
 IN-PROGRESS:
-* Add in additional DEI technology organizations (pull from existing Wiki)
 * Add in slack communities (slofile.com)
 * Add in professional organizations
 * Add in community job boards for tech candidates?
 
-Tech Job Boards/master reference:https://docs.google.com/spreadsheets/d/1IUiVhhH0aWVvigoiup9MitgGmosTtE5Cx7M_OwIq5H4/edit#gid=0
+**Tech Job Boards/master reference:**https://docs.google.com/spreadsheets/d/1IUiVhhH0aWVvigoiup9MitgGmosTtE5Cx7M_OwIq5H4/edit#gid=0
 NOTE: this was a crowd-sourced initiative and I was only one of the contributors, I do not take credit for the amazing work pulled together by the volunteers
 
-**Web Development**
+**Web Development Meet-ups**
 * Microsoft Reactor Toronto: https://www.meetup.com/Microsoft-Reactor-Toronto/
 * C# Corner Toronto Chapter Meetup: https://www.meetup.com/C-Corner-Toronto-Chapter-Meetup/
 * Women Who Code Toronto: https://www.meetup.com/Women-Who-Code-Toronto/
@@ -38,7 +37,6 @@ NOTE: this was a crowd-sourced initiative and I was only one of the contributors
 * MSDevMontreal: https://www.meetup.com/msdevmtl/
 * React Native: https://www.meetup.com/React-MTL/
 * Angular Montreal: https://www.meetup.com/Angular-Montreal/
-* Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
 * GraphQL Meet-up: https://www.meetup.com/GraphQL-Montreal/
 * Vancouver JavaScript Developers: https://www.meetup.com/vancouver-javascript-developers/
 * Houston React Native Meetup: https://www.meetup.com/Houston-React-Native-Meetup/
@@ -59,6 +57,7 @@ NOTE: this was a crowd-sourced initiative and I was only one of the contributors
 * Swift Hack Night: https://www.meetup.com/Swift-Hack-Night/
 * Calgary IOS Developers: https://www.meetup.com/Calgary-iOS-Developers/
 * Vancouver Android Developers: https://www.meetup.com/van-android-developers/
+* Cocoaheads Montreal: https://www.meetup.com/CocoaHeads-Montreal/
 
 **Design**
 * Calgary UX: https://www.meetup.com/CalgaryUX/
@@ -93,3 +92,45 @@ NOTE: this was a crowd-sourced initiative and I was only one of the contributors
 **Data**
 * Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
 * Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
+
+
+Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)
+
+* BIPOC Communities in Tech
+DevColor (Black Professionals in Tech - US): https://devcolor.org/
+Technologists of Color (Black Professionals in Tech - US):https://www.linkedin.com/company/techsofcolor/
+BIT - Blacks in Technology (Black Professionals in Tech - US): https://www.blacksintechnology.net/
+BPTN: Black Professionals in Tech Network (Black Professionals in Tech - CAN/US): https://www.bptn.ca/
+National Society of Black Engineers (Black Professionals in Tech - CAN/US): https://www.nsbe.org/
+Ascend Canada (Asian Professionals - CAN/US): https://www.ascendleadership.org/
+North American Association of Asian Professionals (Asian Professionals - CAN/US): https://to.naaap.org/
+NPower (Underrepresented communities in Tech - CAN/US): https://npowercanada.ca/
+Techqueria | Latinx in Tech (Underrepresented communities in Tech - US): https://techqueria.org/
+ACCES Employment (Newcomers in Tech - CAN): https://accesemployment.ca/
+* Women in Technology Communities
+Move The Dial (Women in Tech - CAN/US): https://movethedial.com/
+Tech Teahouse (Women in Tech - CAN): https://www.linkedin.com/company/techteahouse/
+Women in Tech Network (Women in Tech - Global): https://www.womentech.net/en-ca
+Women Who Code (Women in Tech - Global): https://www.womenwhocode.com/
+Latinas in Computing (Women in Tech - US): https://latinasintech.org/
+Women in Communications and Technology (Women in Tech - CAN): https://www.wct-fct.com/en
+Women in Tech Scotland (Women in Tech - UK): https://www.womenintechscotland.com/
+Women's Society of Cyberjutsu (Women in Tech - US): https://womenscyberjutsu.org/
+Women in Tech (Global): https://women-in-tech.org/
+ADA's List (EMEA): https://www.adaslist.co/about
+PowerToFly (NA): https://powertofly.com/
+*** LGBTQ2+ Communities in Tech **
+VentureOut (LGBTQ2A+ in Tech - CAN): https://www.ventureout.ca/
+Bridge School (LGBTQ2A+ and non-binary identifying individuals in Tech - CAN): https://bridgeschool.io/
+Lesbians in Tech (LGBTQ2A+ in Tech - US): https://lesbianswhotech.org/about/
+Out in Tech (LGBTQ2A+ in Tech - US): https://outintech.com/
+*** Communities with different abilities in Tech**
+LimeConnect (Students with different abilities - CAN/US): https://www.limeconnect.com/
+*** Indigenous Communities in Tech**
+Technology Council (Indigenous communities in Tech - CAN): https://technologycouncil.ca/
+American Indian Science and Engineering Society (Indigenous communities in Tech - US): https://www.aises.org/
+Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN): https://ciit.io/
+*** Military Communities in Tech**
+Operation Code (Military Veterans in Tech - US): https://operationcode.org/
+Veterans Who Code (Military Veterans in Tech - CAN): https://vetswhocode.io/
+Solders in Tech (Military Veterans in Tech - CAN): https://www.rolandgossagefoundation.com/soldiersintech
