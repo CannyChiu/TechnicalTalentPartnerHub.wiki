@@ -1,11 +1,9 @@
-IN-PROGRESS:
-* Add in slack communities (slofile.com)
 
 **Tech Job Boards/master reference:**
 * **https://docs.google.com/spreadsheets/d/1IUiVhhH0aWVvigoiup9MitgGmosTtE5Cx7M_OwIq5H4/edit#gid=0
-**NOTE: this was a crowd-sourced initiative and I was only one of the contributors, I do not take credit for the amazing work pulled together by the volunteers**
+`**NOTE: this was a crowd-sourced initiative and I was only one of the contributors, I do not take credit for the amazing work pulled together by the volunteers**`
 * International Job Posting: https://www.recruitingbrainfood.com/big-list-of-places-to-post-jobs-globally/
-**NOTE: this was another crowd-sourced initiative by RecruitingBrainfood, I do not take credit!**
+`**NOTE: this was another crowd-sourced initiative by RecruitingBrainfood, I do not take credit!**`
 
 **Web Development Meet-ups**
 * Microsoft Reactor Toronto: https://www.meetup.com/Microsoft-Reactor-Toronto/
@@ -47,6 +45,7 @@ IN-PROGRESS:
 * [SLACK] NYCTech: https://www.nyctechslack.com/
 * [SLACK] Tech London: http://www.techlondon.io/
 * [SLACK] Chicago Tech: https://chicago-tech.slack.com/join/shared_invite/zt-ehj1vdqt-Ri8o_wRbRm9cYnSbCRi4Cg#/shared-invite/email
+* [SLACK] South Florida Tech: https://palmbeachtech.org/slack
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -81,8 +80,7 @@ IN-PROGRESS:
 * [SLACK] Mind the Product: http://slack.mindtheproduct.com/
 * [SLACK] Product Manager HQ: https://productmanagerhq.com/join-the-community/
 * [SLACK] Product led Growth: https://productled.com/community/
-
-
+* [SLACK] Product-led Alliance: https://slofile.com/slack/productled
 
 **Information Security/Application Security**
 * Cyber Tech & Risk: https://www.meetup.com/Cyber-Tech-Risk/
