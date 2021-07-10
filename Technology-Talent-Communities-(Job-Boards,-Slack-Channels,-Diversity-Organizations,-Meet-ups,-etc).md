@@ -88,6 +88,7 @@
 * Calgary UX: https://www.meetup.com/CalgaryUX/
 * [SLACK] Designer Hangout: https://www.designerhangout.co/
 * [SLACK] DesignUAE: https://www.designuae.org/
+* [SLACK] United Designers: https://slofile.com/slack/uniteddesigners
 * https://adplist.org/
 
 **Product Management**
@@ -119,6 +120,7 @@
 * [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
 * [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
 * [SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
+* [SLACK] Serverless: https://slofile.com/slack/serverlesschat
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
