@@ -93,6 +93,9 @@ IN-PROGRESS:
 **Data**
 * Data, Cloud and AI in Toronto: https://www.meetup.com/Big-Data-Developers-in-Toronto/
 * Women in AI & Machine Learning: https://www.meetup.com/WinAIML/
+* [SLACK] Datatalks: https://datatalks.club/slack.html
+* [SLACK] AI Researchers: https://slofile.com/slack/ai-researchers
+* [SLACK] Data Science Community: https://community.dataquest.io/
 
 **Some diversity and inclusion organizations to be involved with: (note: this is not a comprehensive list - would love referrals to new organizations as well!)**
 ### * **BIPOC Communities in Tech**
