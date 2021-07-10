@@ -45,6 +45,8 @@ IN-PROGRESS:
 * Cleveland React: https://www.meetup.com/Cleveland-React/
 * [SLACK] Ruby on Rails Link: https://www.rubyonrails.link/
 * [SLACK] NYCTech: https://www.nyctechslack.com/
+* [SLACK] Tech London: http://www.techlondon.io/
+* [SLACK] Chicago Tech: https://chicago-tech.slack.com/join/shared_invite/zt-ehj1vdqt-Ri8o_wRbRm9cYnSbCRi4Cg#/shared-invite/email
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -78,6 +80,8 @@ IN-PROGRESS:
 * [SLACK] Product School: https://slofile.com/slack/product-school
 * [SLACK] Mind the Product: http://slack.mindtheproduct.com/
 * [SLACK] Product Manager HQ: https://productmanagerhq.com/join-the-community/
+* [SLACK] Product led Growth: https://productled.com/community/
+
 
 
 **Information Security/Application Security**
