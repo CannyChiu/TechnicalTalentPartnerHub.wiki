@@ -64,6 +64,8 @@
 * [SLACK] DevChat: https://slofile.com/slack/devolio-devchat
 * [SLACK] Minneapolis, St.Paul Tech: https://slofile.com/slack/msptech
 * [SLACK] TorontoJS: https://slofile.com/slack/torontojs
+* [SLACK] Atlanta Tech404: https://tech404.github.io/
+* [SLACK] RubyDevelopers: https://rubydevelopers.typeform.com/to/l7WVWl
 
 **Technical Leadership**
 * Toronto Software Team Lead Meetup: https://www.meetup.com/Toronto-Software-Team-Lead-Meetup/
@@ -83,6 +85,8 @@
 * [SLACK] Android United: https://slofile.com/slack/android-united
 * [SLACK] AndroidChat: https://androidchat.co/
 * [SLACK] Cocoadevs: https://slofile.com/slack/cocoa-devs
+* [SLACK] iOS Developers HQ: https://ios-developers.io/
+
 
 **Design**
 * Calgary UX: https://www.meetup.com/CalgaryUX/
@@ -121,6 +125,9 @@
 * [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
 * [SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
 * [SLACK] Serverless: https://slofile.com/slack/serverlesschat
+* [SLACK] Firebase community on slack: https://firebase-community.appspot.com/
+* [SLACK] DevOpsCommunity: https://devopschat.co/register
+* [SLACK] Kubernetes: http://slack.k8s.io/
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
