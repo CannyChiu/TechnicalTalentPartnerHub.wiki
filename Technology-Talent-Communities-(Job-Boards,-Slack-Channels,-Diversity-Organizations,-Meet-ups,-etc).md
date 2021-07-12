@@ -180,6 +180,7 @@
 * Technology Council (Indigenous communities in Tech - CAN): https://technologycouncil.ca/
 * American Indian Science and Engineering Society (Indigenous communities in Tech - US): https://www.aises.org/
 * Centre for Indigenous Innovation & Technology (Indigenous communities in Tech - CAN): https://ciit.io/
+* PLATO - Indigenous Software Testers: https://www.linkedin.com/in/scott-dillon-b-mgmt-19a69056/?originalSubdomain=ca
 
 ### *** Military Communities in Tech**
 * Operation Code (Military Veterans in Tech - US): https://operationcode.org/
