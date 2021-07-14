@@ -121,6 +121,7 @@
 * Docker Montreal: https://www.meetup.com/Docker-Montreal/
 * Calgary Cloud Native & Kubernetes Meetup: https://www.meetup.com/Alberta-Cloud-Native-Meetup/
 * Calgary AWS and Serverless meetup: https://www.meetup.com/Calgary-AWS-and-Serverless-meetup/
+* Linux Foundation Cloud Certifications: https://www.credly.com/organizations/the-linux-foundation/badges
 * [SLACK] Cloud Study Network: https://slofile.com/slack/cloudstudynet
 * [SLACK] Site Reliability Engineering: https://slofile.com/slack/sre-community
 * [SLACK] DevOpsLinks: https://slofile.com/slack/devopslinks
@@ -128,6 +129,7 @@
 * [SLACK] Firebase community on slack: https://firebase-community.appspot.com/
 * [SLACK] DevOpsCommunity: https://devopschat.co/register
 * [SLACK] Kubernetes: http://slack.k8s.io/
+
 
 **Testing**
 * Ministry of Testing Toronto: https://www.meetup.com/Ministry-of-Testing-Toronto/
