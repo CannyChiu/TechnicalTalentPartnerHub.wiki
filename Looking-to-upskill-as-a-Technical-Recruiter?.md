@@ -48,6 +48,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * IT Career Pathing Visualization: https://pauljerimy.com/it-career-roadmap/
 * Software Design Pattern Comparisons: https://riccentre.ca/software-architecture-design-patterns/
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
+* What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
