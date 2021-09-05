@@ -19,8 +19,9 @@
 
 **Company Specific Resources**
 * Company Insights: https://craft.co/
-
 * Acquisitions: https://www.crunchbase.com/
-
 * Layoffs: https://layoffs.fyi/tracker/
 
+* Compensation Trend Analysis
+* Levels.fyi:
+* H1B VISA data: https://h1bdata.info/
