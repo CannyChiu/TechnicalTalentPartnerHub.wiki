@@ -49,6 +49,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Software Design Pattern Comparisons: https://riccentre.ca/software-architecture-design-patterns/
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
 * What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
+* The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
@@ -64,6 +65,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * CNET: https://www.cnet.com/news/
 * Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
 * InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
+
 
 **Tech Conferences & Events to Check Out!**
 * [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
