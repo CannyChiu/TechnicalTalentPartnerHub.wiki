@@ -50,6 +50,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
 * What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
 * The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
+* Reflection on offer declines at a start-up: https://www-kapwing-com.cdn.ampproject.org/c/s/www.kapwing.com/blog/what-ive-learned-about-closing-engineers-from-16-rejected-offers/amp/
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
