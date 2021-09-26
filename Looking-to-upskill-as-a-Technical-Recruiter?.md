@@ -45,7 +45,6 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 * Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
 * Equity 101 for Software Engineers at Big Tech and Startups: https://blog.pragmaticengineer.com/equity-for-software-engineers/?fbclid=IwAR14SNshu7cZYM7CTTan_nLkdNDHSDfuCBnJoEUEBGSGQG3uM4YGBAgRT2w&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter -> Great resource for technical recruiters or even Developers to get an understanding of equity options (very very common in tech companies)
-* IT Career Pathing Visualization: https://pauljerimy.com/it-career-roadmap/
 * Software Design Pattern Comparisons: https://riccentre.ca/software-architecture-design-patterns/
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
 * What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
