@@ -18,6 +18,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 
 **Interesting Whitepapers:**
 * LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero -> Interesting data that helps understand what sort of roles to pipeline for 
+* Women In Workplace: https://www.mckinsey.com/featured-insights/diversity-and-inclusion/women-in-the-workplace
 * Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020 -> Great if you're thinking of trying to identify more niche talent pools outside of the big North American cities
 * StackOverflow: https://insights.stackoverflow.com/survey/2020 -> Every year, I take the time to look through Stack's report to better understand what's happening in the world of Software Development
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
