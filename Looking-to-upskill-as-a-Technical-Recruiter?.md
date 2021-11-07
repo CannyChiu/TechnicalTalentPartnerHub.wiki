@@ -53,6 +53,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Reflection on offer declines at a start-up: https://www-kapwing-com.cdn.ampproject.org/c/s/www.kapwing.com/blog/what-ive-learned-about-closing-engineers-from-16-rejected-offers/amp/
 * Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
 
+Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
 * MATT ALDER: Recruiting Future: https://recruitingfuture.com/
