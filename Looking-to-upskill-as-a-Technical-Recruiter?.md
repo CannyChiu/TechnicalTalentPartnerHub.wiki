@@ -52,6 +52,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
 * Reflection on offer declines at a start-up: https://www-kapwing-com.cdn.ampproject.org/c/s/www.kapwing.com/blog/what-ive-learned-about-closing-engineers-from-16-rejected-offers/amp/
 * Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
+* Birds-eye view on modern day tools/frameworks in Software Development: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 
 Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 **Podcasts:**
@@ -68,6 +69,7 @@ Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 * CNET: https://www.cnet.com/news/
 * Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
 * InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
+* Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
 
 
 **Tech Conferences & Events to Check Out!**
