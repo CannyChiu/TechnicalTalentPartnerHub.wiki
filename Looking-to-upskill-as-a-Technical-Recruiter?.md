@@ -53,6 +53,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Reflection on offer declines at a start-up: https://www-kapwing-com.cdn.ampproject.org/c/s/www.kapwing.com/blog/what-ive-learned-about-closing-engineers-from-16-rejected-offers/amp/
 * Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
 * Birds-eye view on modern day tools/frameworks in Software Development: https://www.youtube.com/watch?v=VfGW0Qiy2I0
+* Design systems: A beginner's guide: https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE
 
 Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 **Podcasts:**
