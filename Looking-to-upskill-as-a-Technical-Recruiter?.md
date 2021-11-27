@@ -56,6 +56,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Design systems: A beginner's guide: https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE
 * Talent Attraction Techniques used to hire in the Valley: https://www.kapwing.com/blog/what-it-takes-to-hire-10-employees-in-san-francisco/
 * Career Progression frameworks in the tech space: https://www.progression.fyi/
+* The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 
 Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 **Podcasts:**
