@@ -57,6 +57,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Talent Attraction Techniques used to hire in the Valley: https://www.kapwing.com/blog/what-it-takes-to-hire-10-employees-in-san-francisco/
 * Career Progression frameworks in the tech space: https://www.progression.fyi/
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
+* What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
 
 Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 **Podcasts:**
