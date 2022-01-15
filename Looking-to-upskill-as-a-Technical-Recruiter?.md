@@ -58,9 +58,9 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Career Progression frameworks in the tech space: https://www.progression.fyi/
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 * What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
-* Web Developer Roadmap: https://www.youtube.com/watch?v=7k7ETzqOxn8
+* What is a Staff/Principal Engineer? https://staffeng.com/
 
-Popular Dev Tools/Paths: https://www.youtube.com/watch?v=VfGW0Qiy2I0
+
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
 * MATT ALDER: Recruiting Future: https://recruitingfuture.com/
