@@ -36,6 +36,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder -> Takes your Recruiting/Sourcing tools knowledge to the next level, I learned all about contact finding tools, recruiting automation, boolean string builders, data scraping and more!
 * "Full Stack Recruiter" - Jan Tegze -> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
 * "How to Speak Tech" - Vinay Trivedi
+* Holloway's Guide to Technical Recruiting-> great perspective of hiring from a technical leader, rather than a talent perspective
 
 **Additional Product & Engineering type books & articles:**
 * "The Phoenix Project" 
