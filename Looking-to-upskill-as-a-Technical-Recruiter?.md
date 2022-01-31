@@ -61,6 +61,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 * What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
 * What is a Staff/Principal Engineer? https://staffeng.com/
+* Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
 
 
 **Podcasts:**
