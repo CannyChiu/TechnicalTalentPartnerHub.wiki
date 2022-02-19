@@ -24,6 +24,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
 * ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter -> I always love reviewing Thoughtworks' white papers on emerging technologies, it helps me understand the talent needed down the line
 * State of Javascript: https://2021.stateofjs.com/en-US/
+* 2021 Financial Operating Metrics by Openview:https://openviewpartners.com/2021-financial-operating-benchmarks-report/#.YhFJOJPMI6A -> great insights from VC leaders on how top in-class product companies operate
 
 **Books:**
 * "Powerful" - Patty McCord -> LOVE this book. I align very much with Patty's approach as a talent partner.
