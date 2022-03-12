@@ -39,6 +39,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * "Full Stack Recruiter" - Jan Tegze -> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
 * "How to Speak Tech" - Vinay Trivedi
 * Holloway's Guide to Technical Recruiting-> great perspective of hiring from a technical leader, rather than a talent perspective
+* Stop Asking Questions: https://www.damngravity.com/books/stop-asking-questions-by-andrew-warner -> wonderful tips on creating the right environment for powerful interviews
 
 **Additional Product & Engineering type books & articles:**
 * "The Phoenix Project" 
