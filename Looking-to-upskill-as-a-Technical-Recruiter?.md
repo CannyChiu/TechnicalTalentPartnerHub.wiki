@@ -66,6 +66,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * What is a Staff/Principal Engineer? https://staffeng.com/
 * Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
 * Minimum Viable Product Product Manager (an article on the various competencies of PMs): https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421#.2xhwn3a78
+* On what a Product Manager does: https://news.greylock.com/let-s-talk-about-product-management-d7bc5606e0c4#.30y5krai7
 
 
 **Podcasts:**
