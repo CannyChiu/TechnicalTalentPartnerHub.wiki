@@ -7,6 +7,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * The Sourcing Method by Shally Steckerl: https://www.facebook.com/groups/sourcingmethod -> great for next level sourcing tips!
 * DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
 * WizardSourcer: https://wizardsourcer.com/tools/ -> Fantastic website/resource for Boolean strings, recruiter templates and deep dives into different technologies used by Recruiters. I tinker around with new tools and this has been a great resource!
+* Onereq: https://onereq.com/ -> great community for recruiting professionals to share tips and tricks! Big focus on Early Talent/Campus Recruiting!
 
 **Video/E-Learning Resources:**
 * Mozilla Developer Resources - great for understanding frameworks: https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Web_frameworks#a_few_good_web_frameworks
