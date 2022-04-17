@@ -1,7 +1,8 @@
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
-**Want to better understand your implicit bias - try Harvard's Implicit Bias?**
+
+**Harvard's Implicit Bias Test**
 **Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
 
 **E-courses to look into** 
