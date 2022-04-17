@@ -1,4 +1,3 @@
-With June being both PRIDE & Indigenous History Month in Canada, on top of the main stream dialogue on the challenges that our BIPOC communities are facing, I have been trying my best to educate myself on being a better ally and an active builder of communities. In my self-education, I've been using a number of different resources to learn about diversity & inclusion and I wanted to share these with my network.
 
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
@@ -8,6 +7,7 @@ With June being both PRIDE & Indigenous History Month in Canada, on top of the m
 **E-courses to look into** 
 * https://www.edx.org/school/catalystx: CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
 * https://www.businessinsider.com/free-online-courses-diversity-equity-inclusion-2020-10#diversity-inclusion-and-belonging-6: Some free courses from popular MOOC sites like LinkedIn and through various universities
+* https://www.ualberta.ca/admissions-programs/online-courses/indigenous-canada/index.html: wonderful 12 week free, online course that explores the complex histories & realities of our Indigenous Communities in Canada
 
 **Books:**
 * "Why are all the black kids sitting together in the Cafeteria" by Beverly Tatum
