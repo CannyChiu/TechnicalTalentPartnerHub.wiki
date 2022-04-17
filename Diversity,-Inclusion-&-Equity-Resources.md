@@ -2,8 +2,9 @@
 **Please note: this is just my personal list, these are some grassroots resources I've used. However, there are many great consultants, researchers and thought-leaders within the Diversity, Inclusion & Equity Spaces. I'll also try to update this wiki as I consume new content!**
 
 
-**Harvard's Implicit Bias Test**
-**Implicit Association Test - Harvard:** https://implicit.harvard.edu/implicit/
+
+**Implicit Association Test - Harvard:** 
+* https://implicit.harvard.edu/implicit/
 
 **E-courses to look into** 
 * https://www.edx.org/school/catalystx: CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
