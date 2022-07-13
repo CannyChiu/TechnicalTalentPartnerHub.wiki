@@ -70,6 +70,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Minimum Viable Product Product Manager (an article on the various competencies of PMs): https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421#.2xhwn3a78
 * On what a Product Manager does: https://news.greylock.com/let-s-talk-about-product-management-d7bc5606e0c4#.30y5krai7
 * A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
+* The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
 
 
 **Podcasts:**
