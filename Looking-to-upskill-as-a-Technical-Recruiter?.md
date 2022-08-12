@@ -89,6 +89,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
 * InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
 * Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
+* Career Planning Blogs by Marc Andreessen: https://fictivekin.github.io/pmarchive-jekyll//guide_to_career_planning_part2.html
 
 
 **Tech Conferences & Events to Check Out!**
