@@ -72,6 +72,7 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
 * The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
 * The Product-Minded Engineer: https://blog.pragmaticengineer.com/the-product-minded-engineer/
+* What is the difference between Data Scientists, Software Developers, Data Engineers? https://ryanswanstrom.com/2016/11/28/data-scientists-data-engineers-software-engineers-the-difference-according-to-linkedin/
 
 
 **Podcasts:**
