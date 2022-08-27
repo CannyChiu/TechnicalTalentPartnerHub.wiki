@@ -4,7 +4,7 @@
 
 
 **Implicit Association Test - Harvard:** 
-* https://implicit.harvard.edu/implicit/
+* https://implicit.harvard.edu
 
 **E-courses to look into** 
 * https://www.edx.org/school/catalystx: CatalystX has some wonderful courses on Unconscious bias, Leadership training, Racism & Emotional Tax, etc.
