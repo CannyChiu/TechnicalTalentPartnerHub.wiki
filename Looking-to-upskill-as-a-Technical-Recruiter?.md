@@ -101,5 +101,5 @@ I find recruiting for Engineering & Product quite different from non-technical r
 * [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
 * [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
 
-People Analytics
-* 
+Building Great Companies
+* How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
