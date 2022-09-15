@@ -1,4 +1,4 @@
-I find recruiting for Engineering & Product quite different from non-technical roles so I wanted to share some of the resources that I have found useful! If you know of any other interesting resources, please feel free to reach out to me and I will include it below!
+Over the last 5 years, I've really enjoyed partnering with UX, Security, Product, Engineering & Data teams to build great, global products. I love what I do so I've compiled a list of interesting articles that cover many topics across talent & tech. If you know of any other interesting resources, please feel free to reach out to me and I will include it below!
 
 **Communities:**
 * TechRecruit/TalentCongress: https://www.techrecruit.io/ -> Stacey has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their tools used for their various hunts!
