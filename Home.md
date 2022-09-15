@@ -1,1 +1,1 @@
-Welcome to the CareerResources wiki!
+Welcome to my Technical Recruiting hub! Love what I do so I wanted to share all of my learnings, resources & thoughts on recruiting in the technical space. I cover topics of talent mapping, sourcing, product development (UX, Security, Product, Eng, Data) & talent best practices.
