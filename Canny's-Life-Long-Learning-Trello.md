@@ -1,2 +1,0 @@
-As a huge learning geek, I saw someone build a Trello to keep track their learning and fell in love with the idea.
-Sharing encase anyone else needs a way to track their own learning & development: https://trello.com/b/m6XREdR5/cannys-learning-tracker
