@@ -72,8 +72,14 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
 * The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
 * The Product-Minded Engineer: https://blog.pragmaticengineer.com/the-product-minded-engineer/
-* What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
 * Bar raisers, hiring committees, and other complex ways to improve hiring quality: https://lethain.com/bar-raising-hiring-committees-hiring-quality/
+
+** Data Engineering/Data Science**
+* What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
+
+**Product Management **
+* https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
+
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
