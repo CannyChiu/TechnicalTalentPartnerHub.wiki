@@ -78,7 +78,8 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
 
 **Product Management **
-* https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
+* Product Management First Principles: https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
+* Product Localization: https://medium.com/best-of-i18n/product-localization-what-it-is-and-how-to-make-it-work-for-your-business-b8244362413f
 
 
 **Podcasts:**
