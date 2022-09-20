@@ -57,18 +57,14 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
 * What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
 * The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
-* Reflection on offer declines at a start-up: https://www-kapwing-com.cdn.ampproject.org/c/s/www.kapwing.com/blog/what-ive-learned-about-closing-engineers-from-16-rejected-offers/amp/
 * Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
 * Birds-eye view on modern day tools/frameworks in Software Development: https://www.youtube.com/watch?v=VfGW0Qiy2I0
 * Design systems: A beginner's guide: https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE
-* Talent Attraction Techniques used to hire in the Valley: https://www.kapwing.com/blog/what-it-takes-to-hire-10-employees-in-san-francisco/
 * Career Progression frameworks in the tech space: https://www.progression.fyi/
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 * What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
 * What is a Staff/Principal Engineer? https://staffeng.com/
 * Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
-* Minimum Viable Product Product Manager (an article on the various competencies of PMs): https://blackboxofpm.com/mvpm-minimum-viable-product-manager-e1aeb8dd421#.2xhwn3a78
-* On what a Product Manager does: https://news.greylock.com/let-s-talk-about-product-management-d7bc5606e0c4#.30y5krai7
 * A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
 * The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
 * The Product-Minded Engineer: https://blog.pragmaticengineer.com/the-product-minded-engineer/
@@ -109,5 +105,5 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
 * [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
 
-Building Great Companies
+**Building Great Companies**
 * How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
