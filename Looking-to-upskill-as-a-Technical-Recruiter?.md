@@ -107,3 +107,4 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 
 **Building Great Companies**
 * How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
+* A16z's old blog posts: https://a16z.com/2015/01/09/pmarca-blog-ebook/
