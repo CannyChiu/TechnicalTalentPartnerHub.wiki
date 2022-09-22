@@ -17,19 +17,17 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [AIRS Powered by ADP](https://airsdirectory.com/collections/certifications): When I started in recruiting, I ended up taking both the CIR and PRC certifications through AIRS. Gave great insights on sourcing via Boolean strings and the foundational knowledge of being a Talent Acquisition Partner.
 
 **Books:**
-* "Powerful" - Patty McCord -> LOVE this book. I align very much with Patty's approach as a talent partner.
-* "To Sell is Human" - Daniel H. Pink 
-* "The Fourth Industrial Revolution" - Klaus Schwab -> great insights into where the world may head
-* "Carry That Quota" - Jesse Rothstein -> this really resonated, recruiting is definitely a hybrid between sales and human resources and is not an easy job
-* "UltraLearning" - Scott Young
-* "GAP Selling" - Keenan
-* "Never Split the Difference" - Chris Voss -> If you're looking to up your negotiation game, definitely recommend this one
-* "Work Rules! Insights from Google" - Laszlo Bock -> Super interesting if you're looking to understand some of the human resources methodologies of one of the biggest global technology companies in the world
-* "Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder -> Takes your Recruiting/Sourcing tools knowledge to the next level, I learned all about contact finding tools, recruiting automation, boolean string builders, data scraping and more!
-* "Full Stack Recruiter" - Jan Tegze -> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
-* "How to Speak Tech" - Vinay Trivedi
-* Holloway's Guide to Technical Recruiting-> great perspective of hiring from a technical leader, rather than a talent perspective
-* Stop Asking Questions -> wonderful tips on creating the right environment for powerful interviews
+* [Powerful by Patty McCord](https://pattymccord.com/book/) -> Great insights into Netflix's culture & HR practices. I subscribe heavily to the professional sports team approach to corporate management so I really enjoyed this book.
+* ["The Fourth Industrial Revolution" - Klaus Schwab](https://www.weforum.org/about/the-fourth-industrial-revolution-by-klaus-schwab) -> Great insights into where the world may head due to various changes happening in technology
+* ["Carry That Quota" - Jesse Rothstein](https://jesserothstein.com/) -> This really resonated, recruiting is definitely a hybrid between sales and human resources. Gives great suggestions on how a sales focused individual can manage output.
+* ["UltraLearning" - Scott Young](https://www.scotthyoung.com/blog/ultralearning/) -> A core skill of ANY career path is the ability to learn. This is a great book for the tools needed to stay ahead of the industry and become a life-long learner.
+* [Never Split The Difference - Chris Voss](https://info.blackswanltd.com/never-split-the-difference) If you're looking to up your negotiation game, definitely recommend this one. Chris is a former hostage negotiator turned negotiation teacher.
+* ["Work Rules! Insights from Google" - Laszlo Bock](https://www.workrules.net/) -> Super interesting if you're looking to understand some of the human resources methodologies of one of the biggest global technology companies in the world (Google)
+* ["Top Talent Sourcing Tools for Recruiters" - Jonathan Kidder](https://wizardsourcer.com/top-talent-sourcing-tools-for-recruiters-book/) -> Takes your Recruiting/Sourcing tools knowledge to the next level, I learned all about contact finding tools, recruiting automation, boolean string builders, data scraping and more!
+* ["Full Stack Recruiter" - Jan Tegze ](https://fullstackrecruiter.net/)-> Teaches you about sourcing across various channels like Github/Facebook/Meet-up/etc.
+* ["How to Speak Tech" - Vinay Trivedi](https://www.vinaytrivedi.com/book)-> Great resource for recruiters that are just starting off in technical recruiting and need to learn about how software development works. Imagine a technical terms 101 guide.
+* ["Stop Asking Questions" -Andrew Warner](https://www.damngravity.com/books/stop-asking-questions-by-andrew-warner) -> Wonderful tips on how a recruiter can guide deeper conversations through the art of interviewing.
+* 
 
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
