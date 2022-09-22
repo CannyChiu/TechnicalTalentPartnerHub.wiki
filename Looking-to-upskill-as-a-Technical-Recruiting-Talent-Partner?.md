@@ -35,17 +35,14 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [HIRED: Talk Talent To Me ](https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/)
 * [Tech Recruitment- Michael Juhas ](https://www.techrecruitmentpodcast.com/)
 
-**Blogs or news sites:**
+**Blogs or news sites to follow tech news/trends**
 
-* BetaKit: https://betakit.com/
-* Techcrunch: https://techcrunch.com/
-* IT World Canada: https://www.itworldcanada.com/
-* CNET: https://www.cnet.com/news/
-* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
-* InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
-* Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
-* How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
-* A16z's old blog posts: https://a16z.com/2015/01/09/pmarca-blog-ebook/
+* [BetaKit](https://betakit.com/)
+* [TechCrunch](https://techcrunch.com/)
+* [IT World Canada](https://www.itworldcanada.com/) 
+* [CNET](https://www.cnet.com/news/)
+* [InfoQ](https://www.infoq.com/)-> Great for heavy duty deep dives into all sorts of technical topics and follow software development trends 
+* [Pragmatic Engineer](https://newsletter.pragmaticengineer.com)-> Great for big tech intel and opinion pieces on engineering related topics.
 
 **Tech Conferences & Events to Check Out!**
 * [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
@@ -86,6 +83,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 **Software Engineering**
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 * Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
+* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc):https://technically.substack.com/
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 * Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
 * Equity 101 for Software Engineers at Big Tech and Startups: https://blog.pragmaticengineer.com/equity-for-software-engineers/?fbclid=IwAR14SNshu7cZYM7CTTan_nLkdNDHSDfuCBnJoEUEBGSGQG3uM4YGBAgRT2w&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter -> Great resource for technical recruiters or even Developers to get an understanding of equity options (very very common in tech companies)
