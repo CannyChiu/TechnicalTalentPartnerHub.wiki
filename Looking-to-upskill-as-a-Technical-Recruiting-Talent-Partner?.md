@@ -61,7 +61,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Indeed Hiring Lab: https://www.hiringlab.org/ -> great for research on individual countries and getting a pulse on hiring appetite by industry & skillset.
 
 **A Curated Collection of Diversity, Inclusion & Equity related articles:**
-* Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
+* Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace -> shameless plug, I wrote the article when I was a Pride ERG Co-Chair at my last company
 * On D,E,I terminology: https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
 * On what privilege can look like in day-to-day actions: https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
 * On the impact of mispronouncing names: https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
@@ -81,18 +81,18 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 **In addition to the above Talent/Talent Acquisition Resources, wanted to highlight resources to better understand R&D (Engineering, UX, Trust, Data, Product, and more):**
 
 **Software Engineering**
-* "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
-* Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
-* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc):https://technically.substack.com/
-* What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
-* Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
-* Equity 101 for Software Engineers at Big Tech and Startups: https://blog.pragmaticengineer.com/equity-for-software-engineers/?fbclid=IwAR14SNshu7cZYM7CTTan_nLkdNDHSDfuCBnJoEUEBGSGQG3uM4YGBAgRT2w&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter -> Great resource for technical recruiters or even Developers to get an understanding of equity options (very very common in tech companies)
-* Software Design Pattern Comparisons: https://riccentre.ca/software-architecture-design-patterns/
-* The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
-* Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
-* Birds-eye view on modern day tools/frameworks in Software Development: https://www.youtube.com/watch?v=VfGW0Qiy2I0
-* Design systems: A beginner's guide: https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE
-* Career Progression frameworks in the tech space: https://www.progression.fyi/
+* ["Accelerate: Building and Scaling High Performing Technology Organizations"](https://itrevolution.com/book/accelerate/): Great resource for understanding the challenges/opportunities of building a strong engineering organization - it tells the story of a fictional company attempting to modernize the way they build applications to support business needs
+* [Staff Engineer: Leadership beyond the management track by Will Larson](https://staffeng.com/book): I just started this book, but I loved the insights of developers on the technical track. It goes through the role expectations of Staff+ Engineers at multiple companies through storytelling by multiple Staff Engineers.
+* [Technically](https://technically.substack.com/): Great 101 on software engineering topics like Kakfa, noSQL, APIs, etc.
+* [What is a Code Review?](https://google.github.io/eng-practices/review/reviewer/): Important context if you're unfamiliar with code reviews
+* [SRE vs. DevOps](https://devops.com/sre-vs-devops-false-distinction/)
+* [Equity 101 for Software Engineers at Big Tech and Startups](https://blog.pragmaticengineer.com/equity-for-software-engineers/): Compensation and the various elements within a package are very diverse. Great article for talent professionals to understand what compensation is composed of in the world of technical recruiting.
+* [What is Software Architecture?](https://riccentre.ca/software-architecture-design-patterns/)
+* [The Seniority Roller Coaster - why do Developers get levelled differently across companies? ](https://blog.pragmaticengineer.com/the-seniority-roller-coaster/)
+* [How do you make a strong offer to a Developer?](https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes)
+* [Birds-eye view on modern day tools/frameworks in Software Development ](https://www.youtube.com/watch?v=VfGW0Qiy2I0)
+* [What exactly is a Design System?](https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE)
+* [Career Progression frameworks in the tech space](https://progression.fyi/)
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 * What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
 * Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
@@ -103,6 +103,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 
 **Data Engineering/Data Science**
 * What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
+* [Career Progression frameworks in the tech space](https://progression.fyi/)
 
 **Product Management**
 * Product Management First Principles: https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
@@ -111,9 +112,11 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Product Management Templates: https://productschool.com/templates\
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
+* [Career Progression frameworks in the tech space](https://progression.fyi/)
 
 **UX/Product Design/Product Research**
 * A collection of various company's design principles: https://www.designprinciplesftw.com/
 * Fantastic overview of UX Careers by Nielsen Norman (great for an initial read to understand this area of R&D): https://www.nngroup.com/reports/user-experience-careers/
 * What is wireframing/prototyping? https://medium.com/thinking-design/everything-you-need-to-know-about-wireframes-and-prototypes-76f828a1bcbc
 * An example of a Design System:https://polaris.shopify.com/ or https://mui.com/
+* [Career Progression frameworks in the tech space](https://progression.fyi/)
