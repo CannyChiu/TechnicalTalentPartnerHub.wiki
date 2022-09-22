@@ -93,13 +93,11 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [Birds-eye view on modern day tools/frameworks in Software Development ](https://www.youtube.com/watch?v=VfGW0Qiy2I0)
 * [What exactly is a Design System?](https://webflow.com/blog/design-systems?utm_source=google&utm_medium=search&utm_campaign=general-paid-workhorse&utm_term=keyword-targeting&utm_content=dynamic-search-ads-t1&gclid=CjwKCAiA1uKMBhAGEiwAxzvX90bYDnSTEJqOaCmJyvrTb8lJfzxu1V5Z06-r-4wiQABMLgD4oDNQABoCiQMQAvD_BwE)
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
-* The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
-* What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
-* Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
-* A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
-* The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
-* The Product-Minded Engineer: https://blog.pragmaticengineer.com/the-product-minded-engineer/
-* Bar raisers, hiring committees, and other complex ways to improve hiring quality: https://lethain.com/bar-raising-hiring-committees-hiring-quality/
+* [The Art of Interviewing 10x Engineers](https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers)
+* [What is an API?](https://www.youtube.com/watch?v=GZvSYJDk-us)
+* [Software Testing](https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing): Explanation of the various types of software testing that can be done by Developers or QA.
+* [What exactly is a product-minded engineer?](https://blog.pragmaticengineer.com/the-product-minded-engineer/): I really enjoyed this article. I think engineers get a bad rep as heads-down builders, but the true value of an engineer is solving business problems, NOT writing lines of code.
+* [Hiring Programs](https://lethain.com/bar-raising-hiring-committees-hiring-quality/): A discussion on extra-curricular hiring programs like Bar raisers, hiring committees, and other complex ways to improve hiring quality
 
 **Data Engineering/Data Science**
 * What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
