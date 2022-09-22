@@ -1,6 +1,6 @@
 Over the last 5 years, I've really enjoyed partnering with UX, Security, Product, Engineering & Data teams to build great, global products. I love what I do so I've compiled a list of interesting articles that cover many topics across talent & tech. If you know of any other interesting resources, please feel free to reach out to me and I will include it below!
 
-**Talent Acquisition Communities:**
+###**Talent Acquisition Communities:**
 * [TechRecruit](https://www.techrecruit.io/): Stacey has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their tools used for their various hunts!
 * [Recruiting Brainfood](https://www.recruitingbrainfood.com/ ): Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles. I believe he is more tapped into the European hiring markets.
 * [ThePeoplePeopleGroup](https://www.thepeoplepeoplegroup.com/): For my Toronto HR folks, PPG is an awesome slack community for networking and resource sharing among Toronto-based Human Resources Professionals.
