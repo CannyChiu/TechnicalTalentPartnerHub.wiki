@@ -10,22 +10,11 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Onereq: https://onereq.com/ -> great community for recruiting professionals to share tips and tricks! Big focus on Early Talent/Campus Recruiting!
 
 **Video/E-Learning Resources:**
-* Mozilla Developer Resources - great for understanding frameworks: https://developer.mozilla.org/en-US/docs/Learn/Server-side/First_steps/Web_frameworks#a_few_good_web_frameworks
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode -> great videos and content to understand the various aspects of information technology!
 * Geekruiter Academy: https://www.youtube.com/channel/UCvfRMDDiKKqNVaezfvBVR0A/videos -> Geekruiter is a fascinating resource, Michal is a former CTO of a start-up that now trains technical recruiters. He delivers various trainings through boot camps, mind maps, booklets, etc. I used alot of his content to understand the various relationships across technologies/languages/frameworks/tools.
 * Holistica IT Training: https://holistica.co.uk/ -> Ayub is fantastic, I know he's based in the UK and primarily focuses on training technical recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! He also wrote an awesome history recap of software development.
 * LinkedIn Learning: https://www.linkedin.com/learning/ -> I'm a huge fan of LinkedIn Learning - I find it's a great resource for all of the soft skills required for successful recruiting (communication skills, problem solving, data analysis, negotiation, project management, diversity, inclusion & belonging, and more). Some public libraries provide LinkedIn Learning subscriptions so you may be able to get the above resource for free.
 * AIRS Courses: https://airsdirectory.com/collections/certifications -> When I started in recruiting, I ended up taking both the CIR and PRC certifications through AIRS. Gave great insights on sourcing via Boolean strings and the foundational knowledge of being a Talent Acquisition Partner.
-
-**Interesting Whitepapers:**
-* LinkedIn Emerging Jobs Reporting Hub: https://business.linkedin.com/talent-solutions/emerging-jobs-report#select-country/two-zero-two-zero -> Interesting data that helps understand what sort of roles to pipeline for 
-* Women In Workplace: https://www.mckinsey.com/featured-insights/diversity-and-inclusion/women-in-the-workplace
-* Scoring Top Tech Markets - CBRE: https://www.cbre.ca/en/research-and-reports/Scoring-Tech-Talent-in-North-America-2020 -> Great if you're thinking of trying to identify more niche talent pools outside of the big North American cities
-* StackOverflow: https://insights.stackoverflow.com/survey/2020 -> Every year, I take the time to look through Stack's report to better understand what's happening in the world of Software Development
-* Microsoft's Research on "The New Future of Work": https://www.microsoft.com/en-us/research/project/the-new-future-of-work/?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter
-* ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter -> I always love reviewing Thoughtworks' white papers on emerging technologies, it helps me understand the talent needed down the line
-* State of Javascript: https://2021.stateofjs.com/en-US/
-* 2021 Financial Operating Metrics by Openview:https://openviewpartners.com/2021-financial-operating-benchmarks-report/#.YhFJOJPMI6A -> great insights from VC leaders on how top in-class product companies operate
 
 **Books:**
 * "Powerful" - Patty McCord -> LOVE this book. I align very much with Patty's approach as a talent partner.
@@ -72,6 +61,9 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Company Insights: https://craft.co/
 * Acquisitions: https://www.crunchbase.com/
 * Layoffs: https://layoffs.fyi/tracker/
+* StackOverflow Dev Survey: https://insights.stackoverflow.com/survey/2021 -> Every year, I take the time to look through Stack's report to better understand what's happening in the world of Software Development
+* CBRE - Scoring Top Tech Markets : https://www.cbre.com/insights/reports/scoring-tech-talent-in-north-america-2021#top-talent-markets -> Great if you're thinking of trying to identify more niche talent pools outside of the big North American cities
+* Indeed Hiring Lab: https://www.hiringlab.org/ -> great for research on individual countries and getting a pulse on hiring appetite by industry & skillset.
 
 **A Curated Collection of Diversity, Inclusion & Equity related articles:**
 * Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
@@ -94,7 +86,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 **In addition to the above Talent/Talent Acquisition Resources, wanted to highlight resources to better understand R&D (Engineering, UX, Trust, Data, Product, and more):**
 
 **Software Engineering**
-* "The Phoenix Project" 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 * Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
