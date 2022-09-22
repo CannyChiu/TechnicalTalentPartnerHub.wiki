@@ -121,4 +121,5 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * NIST frameworks: https://www.nist.gov/
 * Common Cyberattacks: https://www.fortinet.com/resources/cyberglossary/types-of-cyber-attacks
 * Tools used in modern day security: https://brainstation.io/career-guides/what-tools-do-cybersecurity-analysts-use
+* Types of careers in Infosecurity: https://www.techtarget.com/whatis/feature/5-top-cybersecurity-careers
 * OWASP - nonprofit geared towards application security: https://owasp.org/
