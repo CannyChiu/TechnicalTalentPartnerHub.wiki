@@ -51,8 +51,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
 * [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
 
-
-**Talent Market Intelligence Sources:**
+**[Work In-Progress]Talent Market Intelligence Sources:**
 * Company Insights: https://craft.co/
 * Acquisitions: https://www.crunchbase.com/
 * Layoffs: https://layoffs.fyi/tracker/
@@ -117,3 +116,9 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [What is wireframing/prototyping? ](https://medium.com/thinking-design/everything-you-need-to-know-about-wireframes-and-prototypes-76f828a1bcbc)
 * An example of a Design System:https://polaris.shopify.com/ or https://mui.com/
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
+
+**[Work In-Progress]Trust & Information Security**
+* NIST frameworks: https://www.nist.gov/
+* Common Cyberattacks: https://www.fortinet.com/resources/cyberglossary/types-of-cyber-attacks
+* Tools used in modern day security: https://brainstation.io/career-guides/what-tools-do-cybersecurity-analysts-use
+* OWASP - nonprofit geared towards application security: https://owasp.org/
