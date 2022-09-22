@@ -2,12 +2,11 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 
 **Communities:**
 * [TechRecruit](https://www.techrecruit.io/): Stacey has built a really great technical recruiting community, I especially love her Dueling Sourcers web series where Sourcers compete and share their tools used for their various hunts!
-* Recruiting Brainfood: https://www.recruitingbrainfood.com/ -> Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles.
-* ThePeoplePeopleGroup: https://www.thepeoplepeoplegroup.com/ -> For my Toronto HR folks, PPG is an awesome slack community for networking and resource sharing among Toronto-based Human Resources Professionals
-* The Sourcing Method by Shally Steckerl: https://www.facebook.com/groups/sourcingmethod -> great for next level sourcing tips!
-* DiversifyTech: https://www.diversifytech.co/ -> Although not HR related, DiversifyTech is a great hub for inclusion resources, job boards for diverse candidates and events to participate in!
-* WizardSourcer: https://wizardsourcer.com/tools/ -> Fantastic website/resource for Boolean strings, recruiter templates and deep dives into different technologies used by Recruiters. I tinker around with new tools and this has been a great resource!
-* Onereq: https://onereq.com/ -> great community for recruiting professionals to share tips and tricks! Big focus on Early Talent/Campus Recruiting!
+* [Recruiting Brainfood](https://www.recruitingbrainfood.com/ ): Love Hung Lee's community, his website contains a great number of global job boards and he has a facebook community + weekly distribution list of thought-provoking talent acquisition articles. I believe he is more tapped into the European hiring markets.
+* [ThePeoplePeopleGroup](https://www.thepeoplepeoplegroup.com/): For my Toronto HR folks, PPG is an awesome slack community for networking and resource sharing among Toronto-based Human Resources Professionals.
+* [The Sourcing Method](https://www.facebook.com/groups/sourcingmethod ): Great for next level sourcing tips!
+* [Wizard Sourcer](https://wizardsourcer.com/tools/ ): Fantastic website/resource for Boolean strings, recruiter templates and deep dives into different technologies used by Recruiters. I tinker around with new tools and this has been a great resource!
+* [One Req](https://onereq.com/): Great community for recruiting professionals to share tips and tricks! Big focus on Early Talent/Campus Recruiting!
 
 **Video/E-Learning Resources:**
 * WomenWhoCode Technology Playlist: https://www.youtube.com/user/WomenWhoCode -> great videos and content to understand the various aspects of information technology!
