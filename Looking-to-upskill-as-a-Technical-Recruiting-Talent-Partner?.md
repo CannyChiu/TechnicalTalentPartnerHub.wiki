@@ -47,6 +47,25 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Acquisitions: https://www.crunchbase.com/
 * Layoffs: https://layoffs.fyi/tracker/
 
+**A Curated Collection of Diversity, Inclusion & Equity related articles:**
+* Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
+* On D,E,I terminology: https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
+* On what privilege can look like in day-to-day actions: https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
+* On the impact of mispronouncing names: https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
+* On what our white allies can do to support us: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234
+* On Equality vs. Equity: https://publichealthonline.gwu.edu/blog/equity-vs-equality/
+* On concrete examples of micro-aggressions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
+* On Intersectionality: https://time.com/5560575/intersectionality-theory/
+* On Inclusion in the workplace: https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
+* 50 Cognitive Biases in the Modern world: https://www.visualcapitalist.com/50-cognitive-biases-in-the-modern-world/
+* Global Diversity & Inclusion Benchmarks (GBIB framework on assessing organization's DEI practices):https://centreforglobalinclusion.org/The-Centre/gdib-model/
+* Deloitte: Six signature traits of inclusive leaders: https://www2.deloitte.com/us/en/insights/topics/talent/six-signature-traits-of-inclusive-leadership.html *** Inclusive Language - 37 terms:** https://buffer.com/resources/inclusive-language-tech/
+* DMIS Model (a model assessing intercultural competencies): https://www.idrinstitute.org/dmis/
+* On the challenges of women in technology**: https://www.hiremorewomenintech.com/
+* On the challenges created for the Indigenous community by the Indian Act: https://www.youtube.com/watch?v=OhBrq7Ez-rQ
+* On the Truth & Reconciliation Act (Canada): https://nctr.ca/
+* How to talk about pronouns at work: https://hbr.org/2021/09/how-to-talk-about-pronouns-at-work-a-visual-guide
+
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
 * MATT ALDER: Recruiting Future: https://recruitingfuture.com/
