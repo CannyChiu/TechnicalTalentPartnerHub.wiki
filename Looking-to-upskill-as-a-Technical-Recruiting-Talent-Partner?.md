@@ -42,30 +42,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Holloway's Guide to Technical Recruiting-> great perspective of hiring from a technical leader, rather than a talent perspective
 * Stop Asking Questions -> wonderful tips on creating the right environment for powerful interviews
 
-**Talent Market Intelligence Sources:**
-* Company Insights: https://craft.co/
-* Acquisitions: https://www.crunchbase.com/
-* Layoffs: https://layoffs.fyi/tracker/
-
-**A Curated Collection of Diversity, Inclusion & Equity related articles:**
-* Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
-* On D,E,I terminology: https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
-* On what privilege can look like in day-to-day actions: https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
-* On the impact of mispronouncing names: https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
-* On what our white allies can do to support us: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234
-* On Equality vs. Equity: https://publichealthonline.gwu.edu/blog/equity-vs-equality/
-* On concrete examples of micro-aggressions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
-* On Intersectionality: https://time.com/5560575/intersectionality-theory/
-* On Inclusion in the workplace: https://www2.deloitte.com/ca/en/pages/human-capital/articles/the-current-state-of-diversity-and-inclusion.html
-* 50 Cognitive Biases in the Modern world: https://www.visualcapitalist.com/50-cognitive-biases-in-the-modern-world/
-* Global Diversity & Inclusion Benchmarks (GBIB framework on assessing organization's DEI practices):https://centreforglobalinclusion.org/The-Centre/gdib-model/
-* Deloitte: Six signature traits of inclusive leaders: https://www2.deloitte.com/us/en/insights/topics/talent/six-signature-traits-of-inclusive-leadership.html *** Inclusive Language - 37 terms:** https://buffer.com/resources/inclusive-language-tech/
-* DMIS Model (a model assessing intercultural competencies): https://www.idrinstitute.org/dmis/
-* On the challenges of women in technology**: https://www.hiremorewomenintech.com/
-* On the challenges created for the Indigenous community by the Indian Act: https://www.youtube.com/watch?v=OhBrq7Ez-rQ
-* On the Truth & Reconciliation Act (Canada): https://nctr.ca/
-* How to talk about pronouns at work: https://hbr.org/2021/09/how-to-talk-about-pronouns-at-work-a-visual-guide
-
 **Podcasts:**
 * PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
 * MATT ALDER: Recruiting Future: https://recruitingfuture.com/
@@ -81,7 +57,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
 * InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
 * Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
-* Career Planning Blogs by Marc Andreessen: https://fictivekin.github.io/pmarchive-jekyll//guide_to_career_planning_part2.html
 * How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
 * A16z's old blog posts: https://a16z.com/2015/01/09/pmarca-blog-ebook/
 
@@ -92,11 +67,29 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
 * [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
 * [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
-**Podcasts:**
-* PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
-* MATT ALDER: Recruiting Future: https://recruitingfuture.com/
-* HIRED: Talk Talent To Me: https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/
-* Tech Recruitment- Michael Juhas: https://www.techrecruitmentpodcast.com/
+
+**Talent Market Intelligence Sources:**
+* Company Insights: https://craft.co/
+* Acquisitions: https://www.crunchbase.com/
+* Layoffs: https://layoffs.fyi/tracker/
+
+**A Curated Collection of Diversity, Inclusion & Equity related articles:**
+* Tips for job seekers, recruiters and leaders on building a diverse & inclusive workforce (Ceridian): https://www.ceridian.com/ca/blog/job-seekers-recruiters-leaders-inclusive-workplace
+* On D,E,I terminology: https://blog.ongig.com/diversity-and-inclusion/diversity-terms/
+* On what privilege can look like in day-to-day actions: https://www.racialequitytools.org/resourcefiles/mcintosh.pdf
+* On the impact of mispronouncing names: https://ideas.ted.com/have-you-mispronounced-someones-name-heres-what-to-do-next/
+* On what our white allies can do to support us: https://medium.com/equality-includes-you/what-white-people-can-do-for-racial-justice-f2d18b0e0234
+* On Equality vs. Equity: https://publichealthonline.gwu.edu/blog/equity-vs-equality/
+* On concrete examples of micro-aggressions in everyday life: https://www.cnn.com/2020/06/05/health/racial-microaggressions-examples-responses-wellness/index.html
+* On Intersectionality: https://time.com/5560575/intersectionality-theory/
+* 50 Cognitive Biases in the Modern world: https://www.visualcapitalist.com/50-cognitive-biases-in-the-modern-world/
+* Global Diversity & Inclusion Benchmarks (GBIB framework on assessing organization's DEI practices):https://centreforglobalinclusion.org/The-Centre/gdib-model/
+* Deloitte: Six signature traits of inclusive leaders: https://www2.deloitte.com/us/en/insights/topics/talent/six-signature-traits-of-inclusive-leadership.html 
+* DMIS Model (a model assessing intercultural competencies): https://www.idrinstitute.org/dmis/
+* On the challenges of women in technology**: https://www.hiremorewomenintech.com/
+* On the challenges created for the Indigenous community by the Indian Act: https://www.youtube.com/watch?v=OhBrq7Ez-rQ
+* On the Truth & Reconciliation Act (Canada): https://nctr.ca/
+* How to talk about pronouns at work: https://hbr.org/2021/09/how-to-talk-about-pronouns-at-work-a-visual-guide
 
 **In addition to the above Talent/Talent Acquisition Resources, wanted to highlight resources to better understand R&D (Engineering, UX, Trust, Data, Product, and more):**
 
@@ -132,4 +125,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
 
+**UX/Product Design/Product Research**
+* A collection of various company's design principles: https://www.designprinciplesftw.com/
 
