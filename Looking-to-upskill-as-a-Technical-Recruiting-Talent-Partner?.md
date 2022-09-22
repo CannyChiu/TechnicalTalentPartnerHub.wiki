@@ -100,21 +100,20 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [Hiring Programs](https://lethain.com/bar-raising-hiring-committees-hiring-quality/): A discussion on extra-curricular hiring programs like Bar raisers, hiring committees, and other complex ways to improve hiring quality
 
 **Data Engineering/Data Science**
-* What is data engineering? https://blog.pragmaticengineer.com/what-is-data-engineering/
+* [What is data engineering? ](https://blog.pragmaticengineer.com/what-is-data-engineering/) 
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
 
 **Product Management**
-* Product Management First Principles: https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
-* Product Localization: https://medium.com/best-of-i18n/product-localization-what-it-is-and-how-to-make-it-work-for-your-business-b8244362413f
-* Product Manager Personas (Innovators/Tuners/Builders): https://www.sachinrekhi.com/3-types-of-product-managers-builders-tuners-innovators
-* Product Management Templates: https://productschool.com/templates\
-* "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
-* What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
+* [Product Management First Principles](https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c)
+* [What is software localization?](https://medium.com/best-of-i18n/product-localization-what-it-is-and-how-to-make-it-work-for-your-business-b8244362413f)
+* [What are the different personas of Product Managers?](https://www.sachinrekhi.com/3-types-of-product-managers-builders-tuners-innovators)
+* [Cool Product Management Templates](https://productschool.com/templates)
+* [What is a product led company/product led growth? ](https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU)
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
 
 **UX/Product Design/Product Research**
-* A collection of various company's design principles: https://www.designprinciplesftw.com/
-* Fantastic overview of UX Careers by Nielsen Norman (great for an initial read to understand this area of R&D): https://www.nngroup.com/reports/user-experience-careers/
-* What is wireframing/prototyping? https://medium.com/thinking-design/everything-you-need-to-know-about-wireframes-and-prototypes-76f828a1bcbc
+* [A collection of various company's design principles ](https://www.designprinciplesftw.com/)
+* [Nielsen Norman - UX Careers](https://www.nngroup.com/reports/user-experience-careers/): Fantastic overview of UX Careers by Nielsen Norman - talks about skills common to designers, nuances between Designers vs. Researchers, and more.
+* [What is wireframing/prototyping? ](https://medium.com/thinking-design/everything-you-need-to-know-about-wireframes-and-prototypes-76f828a1bcbc)
 * An example of a Design System:https://polaris.shopify.com/ or https://mui.com/
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
