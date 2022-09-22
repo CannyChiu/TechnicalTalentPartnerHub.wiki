@@ -26,7 +26,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * ThoughtWorks 2021 - Looking Glass: https://www.thoughtworks.com/insights/looking-glass?utm_campaign=Level%20Up&utm_medium=email&utm_source=Revue%20newsletter -> I always love reviewing Thoughtworks' white papers on emerging technologies, it helps me understand the talent needed down the line
 * State of Javascript: https://2021.stateofjs.com/en-US/
 * 2021 Financial Operating Metrics by Openview:https://openviewpartners.com/2021-financial-operating-benchmarks-report/#.YhFJOJPMI6A -> great insights from VC leaders on how top in-class product companies operate
-* Employment DownSizing: https://www.shrm.org/hr-today/trends-and-forecasting/special-reports-and-expert-views/documents/employment-downsizing.pdf
 
 **Books:**
 * "Powerful" - Patty McCord -> LOVE this book. I align very much with Patty's approach as a talent partner.
@@ -43,9 +42,47 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Holloway's Guide to Technical Recruiting-> great perspective of hiring from a technical leader, rather than a talent perspective
 * Stop Asking Questions -> wonderful tips on creating the right environment for powerful interviews
 
-**Additional Product & Engineering type books & articles:**
+**Talent Market Intelligence Sources:**
+* Company Insights: https://craft.co/
+* Acquisitions: https://www.crunchbase.com/
+* Layoffs: https://layoffs.fyi/tracker/
+
+**Podcasts:**
+* PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
+* MATT ALDER: Recruiting Future: https://recruitingfuture.com/
+* HIRED: Talk Talent To Me: https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/
+* Tech Recruitment- Michael Juhas: https://www.techrecruitmentpodcast.com/
+
+**Blogs or news sites:**
+
+* BetaKit: https://betakit.com/
+* Techcrunch: https://techcrunch.com/
+* IT World Canada: https://www.itworldcanada.com/
+* CNET: https://www.cnet.com/news/
+* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
+* InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
+* Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
+* Career Planning Blogs by Marc Andreessen: https://fictivekin.github.io/pmarchive-jekyll//guide_to_career_planning_part2.html
+* How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
+* A16z's old blog posts: https://a16z.com/2015/01/09/pmarca-blog-ebook/
+
+**Tech Conferences & Events to Check Out!**
+* [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
+* [Collision](https://collisionconf.com/) - one of North America's largest tech conferences!
+* [Elevate Tech Fest](https://elevate.ca/) - awesome tech conference hosted in Toronto!
+* [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
+* [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
+* [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
+**Podcasts:**
+* PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
+* MATT ALDER: Recruiting Future: https://recruitingfuture.com/
+* HIRED: Talk Talent To Me: https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/
+* Tech Recruitment- Michael Juhas: https://www.techrecruitmentpodcast.com/
+
+**In addition to the above Talent/Talent Acquisition Resources, wanted to highlight resources to better understand R&D (Engineering, UX, Trust, Data, Product, and more):**
+
+**Software Engineering**
 * "The Phoenix Project" 
-* "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 * Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
 * Looking to learn more about agile? https://agilemanifesto.org/
@@ -77,34 +114,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Product Management First Principles: https://blackboxofpm.com/the-first-principles-of-product-management-ea0e2f2a018c
 * Product Localization: https://medium.com/best-of-i18n/product-localization-what-it-is-and-how-to-make-it-work-for-your-business-b8244362413f
 * Product Manager Personas (Innovators/Tuners/Builders): https://www.sachinrekhi.com/3-types-of-product-managers-builders-tuners-innovators
-* Product Management Templates: https://productschool.com/templates
+* Product Management Templates: https://productschool.com/templates\
+* "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
 
-**Podcasts:**
-* PLURALSIGHT: All Hands on Tech: https://www.pluralsight.com/resource-center/podcasts
-* MATT ALDER: Recruiting Future: https://recruitingfuture.com/
-* HIRED: Talk Talent To Me: https://hired.com/blog/employers/talk-talent-to-me-recruiting-podcast/
-* Tech Recruitment- Michael Juhas: https://www.techrecruitmentpodcast.com/
-
-**Blogs or news sites:**
-
-* BetaKit: https://betakit.com/
-* Techcrunch: https://techcrunch.com/
-* IT World Canada: https://www.itworldcanada.com/
-* CNET: https://www.cnet.com/news/
-* Technically (Great for intros on topics like Kakfa, noSQL, APIs, etc): https://technically.substack.com/
-* InfoQ (Great for heavy duty deep dives into all sorts of technical topics): https://www.infoq.com/
-* Pragamatic Engineer (Great articles on big tech/the nuances of software development + opinion pieces): https://newsletter.pragmaticengineer.com/p/engineering-career-paths
-* Career Planning Blogs by Marc Andreessen: https://fictivekin.github.io/pmarchive-jekyll//guide_to_career_planning_part2.html
-
-
-**Tech Conferences & Events to Check Out!**
-* [Major League Hacking](https://mlh.io/) - great way to find out about hackathons happening across the world!
-* [Collision](https://collisionconf.com/) - one of North America's largest tech conferences!
-* [Elevate Tech Fest](https://elevate.ca/) - awesome tech conference hosted in Toronto!
-* [TechTO](https://www.techto.org/) - For anyone passionate about learning the tech space in Toronto, check out some of the virtual events they are hosting each month. You can also find some of their past events recorded on Youtube!
-* [Meetup.com](https://www.meetup.com/) - There are many different community groups being run by the community! Passionate about a specific space in tech like Data Analytics or Information Security? There's a group for everyone!
-* [SOSUV](https://sourcingsummit.net/sosuv/)- Sourcing is an important part of the modern technical recruiter's toolkit, I attended SOSUV and picked up great sourcing suggestions from global experts on things like recruiting automation, talent mapping, social media sourcing and more. Definitely recommend!
-
-**Building Great Companies**
-* How to Start a Startup: http://startupclass.samaltman.com/lists/readings/
-* A16z's old blog posts: https://a16z.com/2015/01/09/pmarca-blog-ebook/
