@@ -85,14 +85,10 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * "The Phoenix Project" 
 * "Accelerate: Building and Scaling High Performing Technology Organizations" -> Great resource for understanding the challenges/opportunities of building a strong engineering organization
 * Staff Engineer: Leadership beyond the management track by Will Larson: https://staffeng.com/book -> I just started this book, but I loved the insights of developers on the technical track. As a recruiter, it's always interesting to see the career pathing of developers in addition to getting a sense of how other R&D groups are structured
-* Looking to learn more about agile? https://agilemanifesto.org/
 * What is a Code Review Process (as defined by Google): https://google.github.io/eng-practices/review/reviewer/
 * Site Reliability Engineering vs. DevOps: https://devops.com/sre-vs-devops-false-distinction/
-* What is DevOps? Tech with Nana: https://www.youtube.com/watch?v=0yWAtQ6wYNM&list=PLy7NrYWoggjwV7qC4kmgbgtFBsqkrsefG&index=1
 * Equity 101 for Software Engineers at Big Tech and Startups: https://blog.pragmaticengineer.com/equity-for-software-engineers/?fbclid=IwAR14SNshu7cZYM7CTTan_nLkdNDHSDfuCBnJoEUEBGSGQG3uM4YGBAgRT2w&utm_campaign=Recruiting%20Brainfood&utm_medium=email&utm_source=Revue%20newsletter -> Great resource for technical recruiters or even Developers to get an understanding of equity options (very very common in tech companies)
 * Software Design Pattern Comparisons: https://riccentre.ca/software-architecture-design-patterns/
-* What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
-* What is a Senior Engineer? https://www.kitchensoap.com/2012/10/25/on-being-a-senior-engineer/
 * The Seniority Roller Coaster - why do Developers get levelled differently across companies? https://blog.pragmaticengineer.com/the-seniority-roller-coaster/
 * Making strong offers to Engineers: https://review.firstround.com/make-stronger-offers-to-engineering-candidates-and-boost-your-closes
 * Birds-eye view on modern day tools/frameworks in Software Development: https://www.youtube.com/watch?v=VfGW0Qiy2I0
@@ -100,7 +96,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Career Progression frameworks in the tech space: https://www.progression.fyi/
 * The Art of Interviewing 10x Engineers: https://soundcloud.com/greylock-partners/greymatter-podcast-the-art-of-interviewing-10x-engineers
 * What are APIs? https://www.youtube.com/watch?v=GZvSYJDk-us
-* What is a Staff/Principal Engineer? https://staffeng.com/
 * Tips for a closing call? (as a Hiring Manager): https://lethain.com/closing-calls/
 * A complete breakdown on the tools/career pathing of Software Engineers: https://roadmap.sh/
 * The different types of testing: https://www.atlassian.com/continuous-delivery/software-testing/types-of-software-testing
@@ -116,4 +111,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Product Manager Personas (Innovators/Tuners/Builders): https://www.sachinrekhi.com/3-types-of-product-managers-builders-tuners-innovators
 * Product Management Templates: https://productschool.com/templates\
 * "INSPIRED: How to create Tech Products customers LOVE" -> If you're unfamiliar with the realm of product, this book is a great introduction! 
+* What is a product led company? https://openviewpartners.com/blog/what-is-product-led-growth/#.YQlRelNKgTU
+
 
