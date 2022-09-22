@@ -127,4 +127,5 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 
 **UX/Product Design/Product Research**
 * A collection of various company's design principles: https://www.designprinciplesftw.com/
-
+* Fantastic overview of UX Careers by Nielsen Norman (great for an initial read to understand this area of R&D): https://www.nngroup.com/reports/user-experience-careers/
+* An example of a Design System:https://polaris.shopify.com/ or https://mui.com/
