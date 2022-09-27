@@ -98,7 +98,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [What exactly is a product-minded engineer?](https://blog.pragmaticengineer.com/the-product-minded-engineer/): I really enjoyed this article. I think engineers get a bad rep as heads-down builders, but the true value of an engineer is solving business problems, NOT writing lines of code.
 * [Hiring Programs](https://lethain.com/bar-raising-hiring-committees-hiring-quality/): A discussion on extra-curricular hiring programs like Bar raisers, hiring committees, and other complex ways to improve hiring quality
 
-## **Data Engineering/Data Science:**
+##[Work In-Progress] **Data Engineering/Data Science:**
 * [What is data engineering? ](https://blog.pragmaticengineer.com/what-is-data-engineering/) 
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
 
@@ -123,3 +123,6 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * Tools used in modern day security: https://brainstation.io/career-guides/what-tools-do-cybersecurity-analysts-use
 * Types of careers in Infosecurity: https://www.techtarget.com/whatis/feature/5-top-cybersecurity-careers
 * OWASP - nonprofit geared towards application security: https://owasp.org/
+
+**Looking to conduct additional user research for the groups you support?**
+I firmly believe in the importance of understanding the business areas/groups that you support as a recruiter. I have included online communities & channels that a technical recruiter can engage & partner with. As always, I believe it's important to acknowledge that these communities are not just used for recruitment so please abide community engagement rules in each respective channel.
