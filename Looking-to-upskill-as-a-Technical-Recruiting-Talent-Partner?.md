@@ -100,7 +100,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 
 ## **[Work In-Progress]Data Engineering/Data Science:**
 * [What is data engineering? ](https://blog.pragmaticengineer.com/what-is-data-engineering/) 
-* [https://blog.pragmaticengineer.com/what-is-data-engineering-2/?utm_source=substack&utm_medium=email](What is data engineering? Part 2 )
+* [What is data engineering? Part 2](https://blog.pragmaticengineer.com/what-is-data-engineering-2/?utm_source=substack&utm_medium=email)
 * [Career Progression frameworks in the tech space](https://progression.fyi/)
 
 ## **Product Management:**
