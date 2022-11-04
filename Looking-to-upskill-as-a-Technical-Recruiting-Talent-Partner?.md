@@ -15,6 +15,7 @@ Over the last 5 years, I've really enjoyed partnering with UX, Security, Product
 * [Holistica IT Training](https://holistica.co.uk/): Ayub is fantastic, I know he's based in the UK and primarily focuses on training technical recruiters. His content covers tech recruiting in development, IT support/infrastructure, data/machine learning + AI! 
 * [LinkedIn Learning](https://www.linkedin.com/learning/): I'm a huge fan of LinkedIn Learning - I find it's a great resource for all of the soft skills required for successful recruiting (communication skills, problem solving, data analysis, negotiation, project management, diversity, inclusion & belonging, and more). Some public libraries provide LinkedIn Learning subscriptions so you may be able to get the above resource for free.
 * [AIRS Powered by ADP](https://airsdirectory.com/collections/certifications): When I started in recruiting, I ended up taking both the CIR and PRC certifications through AIRS. Gave great insights on sourcing via Boolean strings and the foundational knowledge of being a Talent Acquisition Partner.
+* [What is Equity by Carta](https://carta.com/equity/learn/what-is-equity/): great resource on understanding equity, cap tables, vesting and more.
 
 ## **Books:**
 * [Powerful by Patty McCord](https://pattymccord.com/book/) -> Great insights into Netflix's culture & HR practices. I subscribe heavily to the professional sports team approach to corporate management so I really enjoyed this book.
